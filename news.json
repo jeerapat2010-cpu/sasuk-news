@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-06T22:41:38.771162Z",
+  "updated_at": "2026-12-07T07:09:55.089212Z",
   "total_items": 150,
-  "source_count": 87,
+  "source_count": 91,
   "sources": [
     "ANTARA News",
     "American Spa",
@@ -17,6 +17,7 @@
     "Euronews.com",
     "FTN news",
     "Facebook",
+    "Forbes",
     "Fortune Business Insights",
     "Frontiers",
     "Future Market Insights",
@@ -25,7 +26,7 @@
     "Hfocus.org",
     "Hospitality Net",
     "Katie Couric Media",
-    "MGR Online",
+    "LINE TODAY",
     "Market Research Future",
     "Marketeer Online",
     "Matichon Online",
@@ -36,28 +37,31 @@
     "Nation Thailand",
     "National Geographic",
     "Nature",
+    "News-Medical",
     "Oncodaily",
-    "Open Magazine",
     "Pace University",
+    "People's Daily Online",
     "PhocusWire",
     "Positioningmag",
     "RYT9",
     "Sage Journals",
     "Sanook",
     "SondhiX",
+    "South China Morning Post",
     "THE BETTER",
     "Thai PBS",
     "ThaiPR.NET",
     "ThaiPublica",
     "Thaigov",
+    "Thaipost.net",
     "Thansettakij",
     "The Atlanta Journal-Constitution",
+    "The Costa Rica News",
     "The Coverage",
     "The Guardian",
     "The Straits Times",
     "The Sun Nigeria",
     "The Washington Post",
-    "TheReporterAsia",
     "UIC today",
     "UroToday",
     "Vietnam+ (VietnamPlus)",
@@ -69,14 +73,13 @@
     "spabusiness.com",
     "spacebar.th",
     "sudsapda",
-    "thaipost.net",
     "thairath.co.th",
     "thecoverage.info",
     "thepeople",
     "thestandard.co",
+    "www.pib.gov.in",
     "กรมส่งเสริมการค้าระหว่างประเทศ (DITP)",
     "การตลาดวันละตอน",
-    "ข่าวภูเก็ต",
     "ข่าวสด",
     "คลาวด์ปัง",
     "ผู้จัดการออนไลน์",
@@ -85,6 +88,7 @@
     "มหาวิทยาลัยธรรมศาสตร์",
     "มิติหุ้น",
     "สำนัก สารนิเทศ",
+    "สำนักข่าวอิศรา",
     "อมรินทร์ทีวี ช่อง 34",
     "เดลินิวส์",
     "เว็บไซต์รัฐบาลไทย",
@@ -92,18 +96,42 @@
     "国际在线"
   ],
   "category_counts": {
-    "นวดไทย": 17,
-    "แพทย์แผนไทย": 17,
-    "สมุนไพร": 16,
     "ข่าวสุขภาพทั่วไป": 16,
+    "เวลเนส": 20,
+    "นวดไทย": 16,
+    "แพทย์แผนไทย": 18,
+    "สมุนไพร": 17,
     "สปา": 11,
-    "ฝังเข็ม": 16,
-    "เวลเนส": 18,
-    "แพทย์แผนจีน": 22,
-    "กัญชา / กัญชง": 15,
+    "ฝังเข็ม": 15,
+    "แพทย์แผนจีน": 23,
+    "กัญชา / กัญชง": 12,
     "เทคโนโลยีการแพทย์": 2
   },
   "items": [
+    {
+      "title": "Feature: Chinese naval hospital ship bridges medicine, culture closer to Namibian youth - People's Daily Online",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA4U290alJQbDF5Tng2UTlNVlhUZVU3cm9HWnlVV2I2bnlVYmkzckt3cUc3c2EyOVk1UDBQOUJiX18yLUNKYjhYNzMzNk9XQmlZei11dnM3d1BtVUlJVG5RTEdmV0s?oc=5",
+      "source": "People's Daily Online",
+      "category": "ข่าวสุขภาพทั่วไป",
+      "region": "ต่างประเทศ",
+      "topic_page": null,
+      "image": null,
+      "summary": "Feature: Chinese naval hospital ship bridges medicine, culture closer to Namibian youth&nbsp;&nbsp;People's Daily Online",
+      "date": "2026-12-07",
+      "id": "7255df70c44b752a7d06fcfbea99daca"
+    },
+    {
+      "title": "How India’s Ayurveda retreats are capitalising on global wellness tourism surge - South China Morning Post",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxON3YtaHl2MElBbVFQam1LMnNodUJtR2JsSEFHT1VkQktzVDdjMDdCOHRYcEF6RDdhUmpubXVoQi1wUzlpc2Q5a18yb3RIZFVVN3RXTWdVSWV6ZkFoUGxCazg4YUVWZGV0TXp2TkJhRk5OVHBMbENRekl1YnNtWlpCSVlQVnMxVXJmeEhMa1QyVEtnZzF3OTcyaDhZcGR3dG9VQUI4R1k3XzU2akFLQ3haT1NQMDJValRJcGpWOFNPMm5UaW9ZYXZLTXM3ZUM1aXlRb29V0gHTAUFVX3lxTE9WR2tUTDhFWEdIWl9xNDRKUG8tVEtibFUyUzFUbVZRNlFjLTNjRXJjc1hySVFSLXJFWGZjVUYwWnhCV2xuWmZ4MjNCUmNjT1FvVHQ4bWRJU1pya2E5YXk4Ty1WOXF0eWVOTWdPVEFHYkZaT0d2S0tJMmdMMEw2VjR2MThXbE53aGNMamxUeXBHUVQ2WkhJVGUxempSdXBiSk4tRXZ6M0NOdWtENk1sdDR5dlA1MXhDcWZ3QmpLdC1tUFZYOW1qVkxQNzkxNmpxWFRhd0k?oc=5",
+      "source": "South China Morning Post",
+      "category": "เวลเนส",
+      "region": "ต่างประเทศ",
+      "topic_page": null,
+      "image": null,
+      "summary": "How India’s Ayurveda retreats are capitalising on global wellness tourism surge&nbsp;&nbsp;South China Morning Post",
+      "date": "2026-12-07",
+      "id": "97c50e789f8436ac34d693d2b249ed06"
+    },
     {
       "title": "‘ภูมนตรา' เกือบเจ๊งแต่กลับมาได้ 'ร้านนวด' เดียวที่ได้ ‘แบรนด์ดังภูเก็ต’ . เบื้องหลังความสำเร็จ “ภูมนตรา คาเฟ่ แอนด์ มาสสาจ” จากเกือบเจ็งสู่ ร้านนวดเดียวคว้า “แบรนด์ดังภูเก็ต” ธุรกิจนวดไทยพรีเมียม ชูอัตลักษณ์ท้องถิ่น ยกระดับวิชาชีพนวดไทย สร้างงานแม่เลี้ยงเดี่ยว . ความบอบช้ำของภาคการท่ - Facebook",
       "link": "https://news.google.com/rss/articles/CBMi_AdBVV95cUxPMnB2cEtwT0tvd2tpUVQtSW1EbWVyTnk3NVJzbzNtSlp3bjRMeHVfU0M0MFRyOVNaa3Nad2ZDRVFmb01pVDJqZU1xN0djQVZlMENLb2wzdy16eTFtNWlrbUVOZlpBYlRtRHdsVUxuTGtCMzhmNW9NN1EtUF9OR1RVaUM2NkpwZXlxMW93MWs1XzJMTHUyTXVwSnBhSWJiUDB5bUEwdmJ0M044ZVduT1RHckxQTUpQVlN6R2xheGxhcTktTGwtazhIejVHNzF1dmVsTWh5T2FaVkt2aTFBSUxYRm9SMkxZM0tXWHQwejFnM2NzSXh0aEQ4SjR3MmIxWExNaFJEcFZMNDZaWFZ0UEVRVjRZSXExelFUb1VtRldOQ2ZJd1BPZUE2VDJpVzJ6OVRFaUh1Q2dET3ZydG5QUkNwdmZNMWR4NkdxQjg0Y1gtdVNIeWJ4TWQ4eTFwSTRueHZBWmRTcHFBZzBKaGhBTmhvRlRQM25rZHZBNnQ3SWZkWGx2RUxkSXBVbFlhZS1hU1JRQWNtdlRGUEZQRG92SEtNMkQ1cDFYUGxldjFyS1ZlbHVoVzZPNTRndkQ4R0tuTld4aUd5QURQTjk1dGNCM1ZHaFBwQ01SRUhPNERRcUM5MEJEeGhhNTk3aHk3M3g4amdtZ0Fhemd4QTJtZHVvWDZKVjBVZ1NrODVRNVBvNVRuNzFveWxzbUZ1TFYyWkdIN2lCWnotNm05SDFPelZTSkRralVaa090RWhWVjRGY1htR1BVXzVXajFCWDdLbXl2czlISjBOVVRCeS0yMHBRVUFJTnFvdk9EcENSTy1EUjBHaXBlR21tSVQ3OTRYa2dhbGs0d1BNaElWZWlJdXNtOHFFVUdRd1pHeFFuQjctbmxhVGtPZUx0b1NzcVUwTTdVSTFpTTZaR2NOaVdCOVRrOWNfOW5PWko1cXdULXZocXlRTjNSeTdHOWkydEZZNWVWWUl0MEpRbTdkbUQwLXVVSDJaUXRiM2hzRFFVVVAxR2pnNUs0ZGpCSnhOcnFDa2pwWlB6WW5raTdVSzJUZlA2dldGUlVqLXBPQjh4OHJkcm12NEpXSy1HLWp1NFp0UC1wcGpKN3h1djVCQlZXbGV6bTdjWTVlSjFfQXJCY0VvbUl1OERReUZsOEFFbnA5QVE2dHR0MDJXVm5TWDBvUmxuOTdBLVhtRW1fa0p0OU51dDlDeUZ6Z252N3M1bUxaYXpfU3B4U3dYcW1NM1FZanRaTU5Wa01KOTJ2T0J3UDIzeHJVSHV5a01LWTREYjNOQUxxQ2k2TGxiMERMeHNmVEdnN3dEMUZCcFNyZnRJZ2xVaktoZDZfWDhkMFA3OWRRQU8?oc=5",
@@ -163,18 +191,6 @@
       "summary": "“พัฒนา” เร่งสร้างความมั่นคงทางยา ยกระดับนวดไทยสู่ผู้เชี่ยวชาญด้านเวลเนส ส่งเสริมการท่องเที่ยวเชิงสุขภาพ&nbsp;&nbsp;NBT CONNEXT",
       "date": "2026-12-04",
       "id": "5e881703f8fc412c315789fdf4b6ca38"
-    },
-    {
-      "title": "ไทยเดินหน้า 'จีทูจี' ดึงต่างชาติรักษา รพ.รัฐ - สธ.ชู 30 คลินิกพรีเมียมเจาะโรคซับซ้อน - Hfocus.org",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE83Mm5jSXl3czM2Y0dIWHEzNC0yZDJvM29aZnBFWEE5Nks5YUJFY3V2aFNGNFNnemtfSnB1NlpvNmRGU3dWbWloX0tKMnprLVh1S1hZUUxCUQ?oc=5",
-      "source": "Hfocus.org",
-      "category": "ข่าวสุขภาพทั่วไป",
-      "region": "ในประเทศ",
-      "topic_page": null,
-      "image": null,
-      "summary": "ไทยเดินหน้า 'จีทูจี' ดึงต่างชาติรักษา รพ.รัฐ - สธ.ชู 30 คลินิกพรีเมียมเจาะโรคซับซ้อน&nbsp;&nbsp;Hfocus.org",
-      "date": "2026-12-04",
-      "id": "f452fb6e1527c8071d019f7bd31fc346"
     },
     {
       "title": "“Andaman Herbal & Spa 2026” ชูภูมิปัญญาอันดามัน สู่เวที Wellness ระดับโลก - NBT CONNEXT",
@@ -297,16 +313,16 @@
       "id": "cc3a16f5d06e7a2f3f616e6ff1cd2cbc"
     },
     {
-      "title": "Review proposes multilevel neural model for acupuncture in knee osteoarthritis - Bioengineer.org",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPc2JsR2gtd2xiMXZ3OWx4WXRySzh5NlNfUDBlN19oX2JjTm9DSFQ3Sjh3QzE0ZldnM2IyMHlxZWVKVmRMVFlKT1NfWUxEWnRCZmNoRXY1ODhTVFF6Nkw1TTlRM01CV3k1RFFzNlVLSVpmS09ya184NVBVTXEwTnlSQmkyQmcycHFmWlBhbG1DbXdpQVZxdV9HYlZmR0p0MkNBY1FTTGFB?oc=5",
-      "source": "Bioengineer.org",
-      "category": "ฝังเข็ม",
+      "title": "Mongolian mind-body interaction therapy shows promise in supporting cancer patients - News-Medical",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOOXgyZENzOTBtbWdMLUV4MnJSdWJCRGduZnB4M2ZYeGdjaFVKOVNHaXFrbnlydzh1WC1oZW9QOFdjam5xaGNGa0NPeUxpODVYVEVkeTg1ZzFtWERNQ2YxSGtwVzBkMmMzd3Rxdi1xUjRudUZQdzhVd0hudmJweEc4Z1Fwa0hEZlU5anVKWnBqaFdMWTQtc3J5RnViNFR4bFFxQ2Z1YzdzTlRiZFdHdjh5UlB0ZzhRTmdpRWRXTWYzR1N2a1Zta05aQko5WQ?oc=5",
+      "source": "News-Medical",
+      "category": "ข่าวสุขภาพทั่วไป",
       "region": "ต่างประเทศ",
       "topic_page": null,
       "image": null,
-      "summary": "Review proposes multilevel neural model for acupuncture in knee osteoarthritis&nbsp;&nbsp;Bioengineer.org",
+      "summary": "Mongolian mind-body interaction therapy shows promise in supporting cancer patients&nbsp;&nbsp;News-Medical",
       "date": "2026-12-03",
-      "id": "33e21dfad342c6f2c7179ec0bab0718f"
+      "id": "e5eb6da6b5eb8e79de91d4678aeed474"
     },
     {
       "title": "AI แพทย์แผนไทย! สธ.เปิด 15 นวัตกรรมเด็ด ตั้งแต่ปรุงยาเฉพาะบุคคลถึงคัดกรองแม่และเด็ก เตรียมโกอินเตอร์ปี 2570 - มติชนออนไลน์",
@@ -319,18 +335,6 @@
       "summary": "AI แพทย์แผนไทย! สธ.เปิด 15 นวัตกรรมเด็ด ตั้งแต่ปรุงยาเฉพาะบุคคลถึงคัดกรองแม่และเด็ก เตรียมโกอินเตอร์ปี 2570&nbsp;&nbsp;มติชนออนไลน์",
       "date": "2026-12-02",
       "id": "b760ec6fa88b70cf8a9107288aff7d4d"
-    },
-    {
-      "title": "ปลดล็อกศักยภาพและพัฒนายาแผนโบราณ - Vietnam.vn",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE02N1BYeDMzTDBOdTBLQXdLYzhaUzV5TXVrZUNmcXZKdlhpdWEzNDV0ZFRtS1R2X3M5Y3oxckI2VjdOUFlyamptUDAwVHpWUzBWUW9IZnFtUENmbk9YNkZxY2JyQTItYVBnWnhzb2tBZTFQeDdnMmNuWmRFb1E?oc=5",
-      "source": "Vietnam.vn",
-      "category": "ข่าวสุขภาพทั่วไป",
-      "region": "ในประเทศ",
-      "topic_page": null,
-      "image": null,
-      "summary": "ปลดล็อกศักยภาพและพัฒนายาแผนโบราณ&nbsp;&nbsp;Vietnam.vn",
-      "date": "2026-12-02",
-      "id": "6148271bdda559d1b1b3d66457a5d08c"
     },
     {
       "title": "InMode ปักหมุดกรุงเทพฯ จัด Global Summit 2026 ผลักดันความงาม–เวลเนส–สปาไทยสู่เวทีโลก - sudsapda",
@@ -357,14 +361,14 @@
       "id": "5dd1a60ce9941e6bb5238d4bc1f14cac"
     },
     {
-      "title": "กรมแพทย์แผนไทยฯ เผยร่าง พ.ร.บ.กัญชา ผ่านชั้นกฤษฎีกาแล้ว จ่อชง สลน. เดินหน้าคุมเข้มทุกมิติ - Matichon Online",
+      "title": "กรมแพทย์แผนไทยฯ เผยร่าง พ.ร.บ.กัญชา ผ่านชั้นกฤษฎีกาแล้ว จ่อชง สลน. เดินหน้าคุมเข้มทุกมิติ - มติชนออนไลน์",
       "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1FSlNickNsTFItS1NscUFLMXBDS0psamt0ejdpN05SS2JsOWdmWDM5ckVrdFlzMnM3dkdZQlFfRkJ4d0o3a0FwdFp5VmdWMHZOVE9jdE1PV0pQcFFrYm9JR09HVzNaTWJmcUE?oc=5",
-      "source": "Matichon Online",
+      "source": "มติชนออนไลน์",
       "category": "แพทย์แผนไทย",
       "region": "ในประเทศ",
       "topic_page": null,
       "image": null,
-      "summary": "กรมแพทย์แผนไทยฯ เผยร่าง พ.ร.บ.กัญชา ผ่านชั้นกฤษฎีกาแล้ว จ่อชง สลน. เดินหน้าคุมเข้มทุกมิติ&nbsp;&nbsp;Matichon Online",
+      "summary": "กรมแพทย์แผนไทยฯ เผยร่าง พ.ร.บ.กัญชา ผ่านชั้นกฤษฎีกาแล้ว จ่อชง สลน. เดินหน้าคุมเข้มทุกมิติ&nbsp;&nbsp;มติชนออนไลน์",
       "date": "2026-11-29",
       "id": "5ccae1fdc621686a592a4a572ebe7cf7"
     },
@@ -501,6 +505,18 @@
       "id": "3776fb45e9549e87a15596f087c4b880"
     },
     {
+      "title": "Clinical Trial Evaluates Electrical Warm Needle Acupuncture for Knee Osteoarthritis Pain - Bioengineer.org",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPYjV2WVNjeVBBdGlEd2k4bmZ3bmZadHZBR0RHRjVtcjdudEdkVVVIVmJEUFkxVTM5SVdQTkNWTWpreS03NjFrTXBZT1ptdFF1UDdIUTRMSnFCY0lHaWoxZkVEaVlPSEJlTG9uY3NueWdhOVFkUGdBNFJEN1VucXBldFdVVG5pRDc4cTNzVnZoQ1lEZ0hWc0pYUHNjQTI5Nm8zeWxTODRVV0pNQVBkNWdDSlBVVQ?oc=5",
+      "source": "Bioengineer.org",
+      "category": "ฝังเข็ม",
+      "region": "ต่างประเทศ",
+      "topic_page": null,
+      "image": null,
+      "summary": "Clinical Trial Evaluates Electrical Warm Needle Acupuncture for Knee Osteoarthritis Pain&nbsp;&nbsp;Bioengineer.org",
+      "date": "2026-11-20",
+      "id": "a61436304e549e1d4f64387958573e5d"
+    },
+    {
       "title": "ส่วนนี้ของ \"หมู\" แพทย์แผนจีนยกเทียบ \"ยาบำรุง 10 ขนาน\" ดีจริงหรือแค่ความเชื่อ? - Sanook",
       "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1idDdYRUp1dUtWRUhOdk16UnNfNGFnSUYwQUxfYVZ5MGhMZTRPNHNENnktRUFvQ0xETjRudjVsazFNOEo4bFJObG1vc3I?oc=5",
       "source": "Sanook",
@@ -619,18 +635,6 @@
       "summary": "ปิดฉาก GWS 2026 ดันยุทธศาสตร์เชื่อมโยง \"แพทย์แผนไทย\" มุ่งเป็น Medical & Wellness Hub&nbsp;&nbsp;Hfocus.org",
       "date": "2026-11-16",
       "id": "13e87bb16fe6df1d7a59b921c3fea833"
-    },
-    {
-      "title": "Boots เปิดตัว SureLeaf สั่งจ่ายกัญชาทางการแพทย์ครั้งแรก! - TheReporterAsia",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBqSDRFMUI3bVMyWkxvcVFLUnFDckgtVHR1SU1KOW5aM2VBaGhneDRPNENsRjUtZnNDMEthWmpEOEtaTVZXSDFWWXVzSkdhVjl5U2ZXOHpyRk1ybmRZdjl3cF9OTU1GckZGU3k5WUZFbGhSMWF4aEhj?oc=5",
-      "source": "TheReporterAsia",
-      "category": "กัญชา / กัญชง",
-      "region": "ในประเทศ",
-      "topic_page": null,
-      "image": null,
-      "summary": "Boots เปิดตัว SureLeaf สั่งจ่ายกัญชาทางการแพทย์ครั้งแรก!&nbsp;&nbsp;TheReporterAsia",
-      "date": "2026-11-16",
-      "id": "88252cbc8b4fdcab8987593b63784b4d"
     },
     {
       "title": "BDMS Wellness Clinic ผนึก Global Wellness Institute เผยเศรษฐกิจเวลเนสไทยโต 8.8% แตะ 46,500 ล้านดอลลาร์สหรัฐ - Positioningmag",
@@ -753,16 +757,28 @@
       "id": "2f4c91a4c225da47ead229b806b3d000"
     },
     {
-      "title": "อุตฯ เวลเนสไทยโตแรง สธ.ชู '4 ดาวรุ่ง' โรดแมป 5 เสาหลัก ดันสู่ 'เวลเนสฮับโลก' . ระหว่างวันที่ 10-13 พฤศจิกายน 2569 ประเทศไทยเป็นเจ้าภาพจัดการประชุม Global Wellness Summit (GWS) 2026 ครั้งที่ 20 ที่จ.ภูเก็ต ภายใต้แนวคิด “The Science, Art and Soul of Wellness” . นายพัฒ - Facebook",
+      "title": "อุตฯ เวลเนสไทยโตแรง สธ.ชู '4 ดาวรุ่ง' โรดแมป 5 เสาหลัก ดันสู่ 'เวลเนสฮับโลก'\n.\nระหว่างวันที่ 10-13 พฤศจิกายน 2569 ประเทศไทยเป็นเจ้าภาพจัดการประชุม Global Wellness Summit (GWS) 2026 ครั้งที่ 20 ที่จ.ภูเก็ต ภายใต้แนวคิด “The Science, Art and Soul of Wellness” \n.\nนายพัฒนา พร้อมพัฒน์ รมว.สาธารณสุข กล่าวว่า ถือเป็นโอกาสสำคัญในการแสดงศักยภาพด้านสุขภาพและเวลเนสของไทยต่อประชาคมโลก และเป็นส่วนหนึ่งของการต่อยอดนโยบาย Medical Investment Hub  โดยใช้โอกาสจากเวที GWS 2026 ขับเคลื่อนการพัฒนาใน 3 มิติสำคัญ ได้แก่ มิติด้านบริการ (Service Hub) ยกระดับบริการทางการแพทย์และสุขภาพมาตรฐานสากล เชื่อมโยงการแพทย์สมัยใหม่ การแพทย์แผนไทย การแพทย์เชิงป้องกัน และบริการเวลเนส รองรับผู้ใช้บริการทั้งชาวไทยและชาวต่างชาติ พร้อมส่งเสริมการท่องเที่ยวเชิงสุขภาพที่สร้างมูลค่าเพิ่มทางเศรษฐกิจ\n.\nมิติด้านการวิจัยและพัฒนา (Research and Development Hub) มุ่งส่งเสริมการวิจัยสมุนไพรและภูมิปัญญาการแพทย์แผนไทย บูรณาการวิทยาศาสตร์ เทคโนโลยี และนวัตกรรม เพื่อสร้างหลักฐานเชิงประจักษ์ด้านคุณภาพ ความปลอดภัย และประสิทธิผลของผลิตภัณฑ์ ควบค - Facebook",
       "link": "https://news.google.com/rss/articles/CBMisgdBVV95cUxOdGpoWlhrVVh3RHdkWUVwS3lBcUNhM184am5NVmQtVUY3MHhhWVk2aHhucnZ1cWRLMnR2NllyTzM3LVh6OFlKMFR0VkxraVVqcHM0ZW85bjdZRS1jSGlveXBSRGFxN2xYQ2d3aF9WMWo1aUJnMUdqUUdpOVRITEdHeUdzR3VTdFNLcGUxRkJQWVdMVkRpMmFHZFJCQ0dGd2hyU2RlOXFILXg2TmlGb2RPS1IxQ1JXemdlRjJOTUFsUlJUam5ickRDM0laVTFuUUlrMmJxOHVrOG9uSGZfTzJqd3B3UnBWT2Jkc1VCNnBkcUtTaTk4TjhZSS1YVkJ5ZzQwU2o1SDlDb3Y2Q3k1dlBtVUpxdnlmQ0tCZ0NhLS1WRXJOeWpXdXBQUmx4ZVlSX2k1dGZjVGZpeFI4ZmpVR3dnRVZVbW5TYnNyM1g3S1o1d0dWNzNQblMtdnY3ODc3aVJlaGxON0tuYlg5bXRlbW1JeTM3Uk45TEpFYWNmMGhlLWs5YUdoMFVSRHlzMFhkaTQyODl0VmZsaGxQRXhTTUZ0dUpRV213UDlWUmVRRzljT0lKUkdQTTNHeWFiZXdtek9ZNlZ3dzRwd3d4NS00R1NYYnQwNWFkamZQRGRNT2dYQnNWMWVIdVVNaFlkMzE4TlgwTjJ4MXV3d3ZhSVA2TjFPUm9JVFdWQ3Q2cGVQSTlOcVpUdzN4aXdxR29rSzlJeHV3UXBmeXh1a2hxU3RWSk9OS2dLWGk0N0J2NTd4bHMtWmMxVE5HNkdCMFFHZS1Kdm96YXhWOVpiandsbzJEUVJsaEJQSUJHN3RiMTJCZ0hGeXBCcnZCU3JLUlhHMUw4Sl9QaFdESUQ5MmUzZXVKTEl6a0lqYVFPQmtwSkxWSENQNU5sdVMtTy1kN3ROYTc0T1FyVlB5YmFVby1JcHdmV2RqdlRLUjFLdXhYX2V0R3picHc1aHBUUEoyOWRZV1h4TU9NUVJwUU4zNERESDNsUmJMN3RjTGJ0TUVZWGJKVlZNc3B1c2ZTVWxJVmMtS1pPemZJc1JDWnlUVzhiOWJTekRUcHBVdkgxaUFwbnJHamdIRVp5SG1mUzJXWl8yR0JVMktTblhQS3JvTW9WUWR2dmlkcmt0dm9CN0JmTk1BeVhwYkM2czFnX1llWFhUMHlVck1oOFgyQ043bFdLVHVwQm1qMy1ITWJHYmFGaFIwelpTMlk2Z0FwSWRhWkk0U25rQ2tiYmhUNE1jVGtZVFZ4eTZWbS13?oc=5",
       "source": "Facebook",
-      "category": "เวลเนส",
+      "category": "แพทย์แผนไทย",
       "region": "ในประเทศ",
       "topic_page": null,
       "image": null,
       "summary": "อุตฯ เวลเนสไทยโตแรง สธ.ชู '4 ดาวรุ่ง' โรดแมป 5 เสาหลัก ดันสู่ 'เวลเนสฮับโลก' . ระหว่างวันที่ 10-13 พฤศจิกายน 2569…",
       "date": "2026-11-12",
       "id": "efb317fe28b8d980bed1fb5ecc432312"
+    },
+    {
+      "title": "สธ. เปิด Roadmap 5 เสาหลัก วัฒนธรรมเชื่อมโยงภูมิปัญญา ดันเวลเนสไทยสู่ระดับโลก - Hfocus.org",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBHbmVFR3JRS3lIVzdRcFZRcUpiQTZFLXY0dkdSbTdWRFE3RUFjWm1sSThlXzF1bVdTUG91a093T19NVnJRLS1Rb044N1lPVjFTcnpXbUhtMA?oc=5",
+      "source": "Hfocus.org",
+      "category": "เวลเนส",
+      "region": "ในประเทศ",
+      "topic_page": null,
+      "image": null,
+      "summary": "สธ. เปิด Roadmap 5 เสาหลัก วัฒนธรรมเชื่อมโยงภูมิปัญญา ดันเวลเนสไทยสู่ระดับโลก&nbsp;&nbsp;Hfocus.org",
+      "date": "2026-11-12",
+      "id": "b218edf391181aea2388060ffab37a3e"
     },
     {
       "title": "สมเด็จพระนางเจ้าฯ พระบรมราชินี เสด็จพระราชดำเนินไปทรงเปิดการประชุมระดับนานาชาติ Global Wellness Summit 2026 และทอดพระเนตรนิทรรศการนวัตกรรมสมุนไพรไทย ณ โรงแรมอังสนา ลากูน่า ภูเก็ต - สำนัก สารนิเทศ",
@@ -777,10 +793,10 @@
       "id": "b9b343b0e8921960480ee69b3b5a5cbd"
     },
     {
-      "title": "สมเด็จพระนางเจ้าฯ พระบรมราชินี เสด็จพระราชดำเนินไปทรงเปิดการประชุมระดับนานาชาติ Global Wellness Summit 2026 และทอดพระเนตรนิทรรศการนวัตกรรมสมุนไพรไทย ณ โรงแรมอังสนา ลากูน่า ภูเก็ต\n\nวันที่ 11 พฤศจิกายน 2569 เวลา 09.00 น. สมเด็จพระนางเจ้าฯ พระบรมราชินี เสด็จพระราชดำเนินไปทรงเปิดการประชุมระดับนานาชาติ Global Wellness Summit 2026 และทอดพระเนตรนิทรรศการนวัตกรรมสมุนไพรไทย ณ โรงแรมอังสนา ลากูน่า ภูเก็ต อำเภอถลาง จังหวัดภูเก็ต\n\nเมื่อเสด็จพระราชดำเนินถึง นายพัฒนา พร้อมพัฒน์ รัฐมนตรีว่าการกระทรวงสาธารณสุข นายสุรศักดิ์ พันธ์เจริญวรกุล รัฐมนตรีว่าการกระทรวงการท่องเที่ยวและกีฬา นายโชตินรินทร์ เกิดสม ผู้ว่าราชการจังหวัดภูเก็ต นายแพทย์สมฤกษ์ จึงสมาน ปลัดกระทรวงสาธารณสุข นายแพทย์พงศธร พอกเพิ่มดี อธิบดีกรมการแพทย์แผนไทยและการแพทย์ทางเลือก นางประภา เหมมินทร์ ผู้ช่วยรองประธานกรรมการฝ่ายกิจกรรมองค์กร ลากูน่าภูเก็ต นาง Nancy Davis ประธานเจ้าหน้าที่บริหาร Global Wellness Summit (GWS) พร้อมด้วยผู้บริหาร ข้าราชการ และคณะผู้จัดการประชุม เฝ้าทูลละอองธุลีพระบาทรับเสด็จ\n\nในโอกาสนี้ พระราชทานพระราชวโรกาสให้ นายพัฒน - Facebook",
+      "title": "สมเด็จพระนางเจ้าฯ พระบรมราชินี เสด็จพระราชดำเนินไปทรงเปิดการประชุมระดับนานาชาติ Global Wellness Summit 2026 และทอดพระเนตรนิทรรศการนวัตกรรมสมุนไพรไทย ณ โรงแรมอังสนา ลากูน่า ภูเก็ต วันที่ 11 พฤศจิกายน 2569 เวลา 09.00 น. สมเด็จพระนางเจ้าฯ พระบรมราชินี เสด็จ - Facebook",
       "link": "https://news.google.com/rss/articles/CBMimghBVV95cUxNV1hKTERTVkxtNGhwUVlmaGhhNU5CS0xsZDljdXdWN1R1OVdZTlgzTVpqb0dLbnJZTnJkS3JlQlVrRTBINjJOMW9abjNZUDE2V3Z3bk9YOF9NZUViT1IwVi02clpiUlNKXzRQWXlNTXotUUxIRTRuQV9HRXhZX1o0TW1YNktUNWU0eTNud3FIbl92VnVFVk9TMnpsYjFEa0ZUZ0tHT2owcTYwakRqY005aTZwSjh2SGctWGFPZEVZVHNjUjUyMXcxcGtTTFppZjNMdXlnQUhfcmU1WWhIRFdrUXhSbTN6QjhsZThCNDBLV3V5X0dKckVBb2ttb1gwRkNwYUktX1FwdkVEZ19XNTZQS1pRZS10YUJmdkdIX0FKYk9KWUtWcmhid1RFdi10X2VDYkE0ZDV5a2hXLWdlNmFjanJaUVZWS2FSRHV4RVlCZS1vQ04zQkgxbmJ4ZUs2QlNSTzdVNUxjNWFZQzRrOExLQUs0Z2h6REF5d2dmZDZ6d2c2d183OTAzYnNMQmx0N21faVZCNEFHV1V1UkFBYXQ2UncwSW9lQzJRcEhmanNEdERjLVRrVEtlVFFyN0ppR21RVUVnMjRLMDdMbkFHcC1kczQyUTlZeVhXTUZjWE1TNTJfQm1kQW1QZ1FvZWlTZVZzc3U4dnJZaE5nRlNDWmRFOFo3UG9JanhkRjR3VDljZm9KOXZEWFVHUC1qbDc3U2JDQ0NiUm1oeURBa1B4TU9mLVNBSncyQlQ4S3lfdTZ4QXFIbkdaUGs0cUhkZmcyTWdpMV95WVJEeTV4bXk2T09zdUxKZlZUcWNUbEhTWjhLSVA0NTNOaDNfMnpOd3RVRXlNWVhJS1RaMDJQVEtjdERCSE91UThDWG1fWjY4cW9yTnRpdzJXSWZVelh0bWp1OU1mVEtwNlJCXzRCNlY3SmgteXFiRE5zbEVLNVBRNUFBTndWRkREWTJnd1p4dmQ2QVFQVlQ3bG56YkV2YTBSUEdkM3BoSldTV1cwRXVoOEdWbWZxV05ucUNDcHFGRnlIcDcwc0R4eW9fSXdicjdQTGtzcy1NckNFeHVJTjlHSUpjeW82UUMwaC1Cc1RaaVRkWkpLNEk0N0RhWGRQUHlYODlPak9iRW52TWxPRFhFVndDUGlvQjl4U1c1RHB5MkZtQ2xWTHFPMWg0OFVxdGllcHdVaWUzdUVyZnl6SHpVTFcxNHVGektVLXltQXh3VUthblF6OWNWZ1VDaEpnbnhFOXE0d2lNVkp4Rm5qTGlRNkdLMFhmQzZlUndnNDFtWi04cGpOSFpfWjNvOVk2VnJEQjNUSGhuUmlOem5PY0RfYzVlUEdvUFpKbFg5VWswMzhBRmN2cFh1ZW1PWm4yX3ZYcUtWSXRKSl9mN21qUEE?oc=5",
       "source": "Facebook",
-      "category": "แพทย์แผนไทย",
+      "category": "สมุนไพร",
       "region": "ในประเทศ",
       "topic_page": null,
       "image": null,
@@ -957,6 +973,18 @@
       "id": "86b27ab3728ecbae44e6abad35bd67ac"
     },
     {
+      "title": "สธ. เพิ่ม ‘แพทย์แผนจีน-เวชสถิติ’ ให้ ‘นับอายุงานต่อเนื่อง’ เพื่อรับ ‘เบี้ยเลี้ยงเหมาจ่าย’ ได้ - The Coverage",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5DWFdPSkFBajlkN3gxZlVTNmo3eUxiblp5M0xDWnBlbW5DdGx6dGFGcUZoWlVQNzlyOXBXcXV0bGJPR3ZvT3FScGR3ZDZtNS1CYVVqU1B4R2Zhdk0?oc=5",
+      "source": "The Coverage",
+      "category": "แพทย์แผนจีน",
+      "region": "ในประเทศ",
+      "topic_page": null,
+      "image": null,
+      "summary": "สธ. เพิ่ม ‘แพทย์แผนจีน-เวชสถิติ’ ให้ ‘นับอายุงานต่อเนื่อง’ เพื่อรับ ‘เบี้ยเลี้ยงเหมาจ่าย’ ได้&nbsp;&nbsp;The Coverage",
+      "date": "2026-10-16",
+      "id": "3309120de64b97cf9154e7531dbbc64f"
+    },
+    {
       "title": "Design of the Phase 3 CALM Bladder Trial of Acupuncture During BCG and Intravesical Chemotherapy - Sarah Psutka - UroToday",
       "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOMDVPVzluUHRoejJiYmlFSkdPSWR1T29DaERXLS1JRVRvcGNHVzVmSnJ1Z3hnSXdoUXkycWYzRWtxUUtRbEJua2NiTDVIZkFuX2R2bnRDY3lCSGhhd0tMQXpQU0hsXzNSWHpXRGRiSVhocGlaRzM0R2NKZWdweS1OTHdCMmpYUmNZcDNNV1RkS3lzdVpZbk03eUgzNExtemhPeERrUzlibldsMzJsNm9tWFRDY04weklEQ3hyYkNXdmVZZnFjNk00dFZ4OGtVbnZZRjI4aGFSZGRGOEpXMnRzaklieUNaWkd0bXlDZ1VXNzRrVS14R29JNTM2dnNES1N4aWRubmVxSUNRbzFJ?oc=5",
       "source": "UroToday",
@@ -1041,16 +1069,16 @@
       "id": "f8104a9ff8111b38b41436f6366f32d1"
     },
     {
-      "title": "มูลนิธิกสิกรไทย ผนึกคลินิกการแพทย์แผนจีนหัวเฉียว พัฒนา \"พืชยาน่าน\" สู่ระบบ \"วัตถุดิบยามาตรฐาน\" สร้างรายได้ชุมชนควบคู่ฟื้นป่าต้นน้ำ - MGR Online",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5tb2EzQThxUW9jQVhmTm15VXZXR2oyZVJGR2IzZ3ZEcFN6N09xMENmS2V3VW1lbkNKNllrUHJPVEFEeEY4NllQT0xCT0c0N2g4UTgzbGFoYXByRkxvYWJfXzhZMzZHMS1JTEE?oc=5",
-      "source": "MGR Online",
+      "title": "มูลนิธิกสิกรไทย จับมือคลินิกการแพทย์แผนจีนหัวเฉียว และจ.น่าน ร่วมพัฒนาพืชยาน่าน สร้างรายได้ชุมชน - สำนักข่าวอิศรา",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBvQThrdzRCa1lsVGJLUnhvTnlxTHUxTm9WUGktS1d3Qy1aMGtWNTg2WWI3UWFrbVBTTGNiNG1ucXhCekMwd19mS2lxNW9QWEdRVEZPT1dOYVp2OHdMZXVKNmc0ZXRoc2JXTFFNUlFzSlV6bWh2Zmc?oc=5",
+      "source": "สำนักข่าวอิศรา",
       "category": "แพทย์แผนจีน",
       "region": "ในประเทศ",
       "topic_page": null,
       "image": null,
-      "summary": "มูลนิธิกสิกรไทย ผนึกคลินิกการแพทย์แผนจีนหัวเฉียว พัฒนา \"พืชยาน่าน\" สู่ระบบ \"วัตถุดิบยามาตรฐาน\"…",
+      "summary": "มูลนิธิกสิกรไทย จับมือคลินิกการแพทย์แผนจีนหัวเฉียว และจ.น่าน ร่วมพัฒนาพืชยาน่าน สร้างรายได้ชุมชน&nbsp;&nbsp;สำนักข่าวอิศรา",
       "date": "2026-10-02",
-      "id": "dd87f93f3432504855902111659cdf0f"
+      "id": "397cedba3d3ce5df1c60672422747f88"
     },
     {
       "title": "ดร.นพ.ไพโรจน์ ชี้กฎหมายกัญชาไทย ถึงเวลาสร้างระบบกำกับ-บังคับใช้ได้จริง",
@@ -1077,18 +1105,6 @@
       "id": "850699e0f8e6b4bfb27b33f3a9b8ac98"
     },
     {
-      "title": "Agential Events เปิดฉาก ‘Agential Cannabis 2026’ เวที B2B กัญชาทางการแพทย์ระดับนานาชาติ เชื่อมอุตสาหกรรมเอเชียแปซิฟิกสู่ตลาดโลก - ผู้จัดการออนไลน์",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE84NU9IdTRFcFBNcU5OYk1nOXZZT3NvdjBJMldpdjdqbldVOG5IZ1hnb296bjlDY3dmNzJWWVE3ZUJobXczSG9FSzZ0bkgtM2pDakxIcFUzaTd2NS1ZclNPcTc5VjVBcjA?oc=5",
-      "source": "ผู้จัดการออนไลน์",
-      "category": "กัญชา / กัญชง",
-      "region": "ในประเทศ",
-      "topic_page": null,
-      "image": null,
-      "summary": "Agential Events เปิดฉาก ‘Agential Cannabis 2026’ เวที B2B กัญชาทางการแพทย์ระดับนานาชาติ…",
-      "date": "2026-09-29",
-      "id": "1ab0312eb4d303f08674a676c190ed60"
-    },
-    {
       "title": "Goat Yoga And High Tech Healing: Inside Wyoming's Booming Wellness Tourism Trend - Cowboy State Daily",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZzBhbDVHaldKT01HOUxucnpKejdOVXlKcy1NeExGVjdFUWp2TXRxSUpyRmI4YUoxMXV2eHFGM2RHVzVHUC04OUtwdWVfVkNDSHZ1ODktUjRQNHM2c18tTEZISUJJMTFEbnNtanZiRXM2ZkNjM3JTQ0ltUnN3UG1UREJHU050WWRBMUpJb0g5Q2tWOTZpWHR4a1pWQTFJMTNjSzhjSVdtQVNyY2kyQ3VDZ3lfUDI?oc=5",
       "source": "Cowboy State Daily",
@@ -1099,18 +1115,6 @@
       "summary": "Goat Yoga And High Tech Healing: Inside Wyoming's Booming Wellness Tourism Trend&nbsp;&nbsp;Cowboy State Daily",
       "date": "2026-09-27",
       "id": "e9bdcfe6552d5bca1f03951256fd7167"
-    },
-    {
-      "title": "Away and Exclusive: Wellness retreats are the new luxury holidays - Open Magazine",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNc3pHY3MxMVNLdVdxUEJaQjB0MmZ6RWxEbFc2Y1hYeUg2eUI1MC1EMUg5a1BydUJfcUE0elJKOHdSeEwyOU1TX1NSa3BCVV84ak9LVkdreFF2emNPV0pwZVktNVdSbWUwdzdVWDBQMUZ6VmdHaUM0Tkd6cU1lTlZ4NGRNYkJQMjhtcFJjQjZmZzVWa2RERVMtWVdyY0NIdnZJdmIwSFhScw?oc=5",
-      "source": "Open Magazine",
-      "category": "เวลเนส",
-      "region": "ต่างประเทศ",
-      "topic_page": null,
-      "image": null,
-      "summary": "Away and Exclusive: Wellness retreats are the new luxury holidays&nbsp;&nbsp;Open Magazine",
-      "date": "2026-09-26",
-      "id": "4c0d1f9b8077883577ae8a56f722e71a"
     },
     {
       "title": "Spa Industry Trends 2026: Medical Spas, Longevity & Spa Tourism - Hospitality Net",
@@ -1173,18 +1177,6 @@
       "id": "1221e09d79f9e892f708ed2a300b8012"
     },
     {
-      "title": "Integrated DNA Technologies and Aldevron Launch New Cas9 mRNA Solutions to Accelerate Path from Gene Editing Research to Development - Business Wire",
-      "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNNGYtTUhFLWRyZ0RDYzZOV092Vi1DdGtpNXJINURmYWdjODVxcHpUVThwTm1WcTh3b2JkZmhTMzNTUWQwVjY0cml3ckE5c0l4ZkZZVWZIMnhKZXNHWWdvN25teHg0VnJxZ3JWNzYxTUhCUkc3TVZkZlk2ZllTWGctZkFKMjVMMDRieHFiZ05WaWVfeDQzdVBOTnV1cmRRdG5xenNSemt1LWRwUWZRaUJpYXoxVEdVb19WRjNVR251Q3NzanBJNXRjcTBGbW9abjh6MXBGc1BvMllFN2ZJLUxFNDUwUzk2eGZkTENrUm51czJkYnZxcVN0UVpWSmQ1Y1JheFVqZVFjdVE0bEEwWHEwT3FTN1NCNGh2?oc=5",
-      "source": "Business Wire",
-      "category": "ข่าวสุขภาพทั่วไป",
-      "region": "ต่างประเทศ",
-      "topic_page": null,
-      "image": null,
-      "summary": "Integrated DNA Technologies and Aldevron Launch New Cas9 mRNA Solutions to Accelerate Path from Gene Editing Research to…",
-      "date": "2026-09-16",
-      "id": "bda0ed55405e113844eaa430a4a0acbd"
-    },
-    {
       "title": "The future of health lies in returning to nature –Omoregie, wellness & health advocate - The Sun Nigeria",
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMGhsS2hPSm81ckh6UFRzSUdTZlZGRnFpT185ZkRaVXRqUERQbnNkYmdsMGZrR3BMSGlWbGZDcnBlWmpRb21nbWJ2ekhhVWlNUDJsakY0c1FrUjVvVTVaY0xCbjJmTXFWUG4za2R4Z0dCSjhEcDRHOV8xbEZ5VXBSMDFLRzNKaXU3U2dUbjdYZkk0ZkNlOHB2SXdzaEdaNDd2X3FF?oc=5",
       "source": "The Sun Nigeria",
@@ -1209,18 +1201,6 @@
       "id": "d42dbb22c5d52dcde0af2a63647c8dd9"
     },
     {
-      "title": "ภูเก็ตดึงสุดยอดนักนวดทั่วโลกประชันฝีมือ ยกระดับมาตรฐานวิชาชีพนวดไทยสู่เวทีโลก - ข่าวภูเก็ต",
-      "link": "https://news.google.com/rss/articles/CBMixwdBVV95cUxPdnJZWDhXQkY4NkhaZlUxdTF0cTVJc1lxck5wSHZ1T19ZSjRwRlF3MEpmZUp5VHk0ek5HSjhnVTZLTkFpaHZTZXBmcHgxUmYyTHQtY0lNX21kSGFrb1V1bXhEYTlfNXRucTdBSjhUTlVoeG1PMnlOMU55MHNrajlOSGtOVXR6UTcxRVNTMlcwLWR2Q0QyNllGWlVid3pfWjlNNnBZV3A1UzktVllHYkkyMjJuNzRrY0xLSmQzY0cwMW5ZYUMyWm0xTnd5cDd5M2hPOXpaaXVZOWEwQVNYNC1lSDUwamR4bk9wRl9fVEQ5ZkJZczRrZWhQWFVoQWp3RGoweEhUVjhyY2cxT2V0eHcwWFppS1Q4Q0ItYUJEUnpIbDBBREFNRGNnUmRPbTdja1FpUkVac0laZzMzWGpZbzFpclF5Q0tfZHltbF9ETFhUM1BnLXpUdC1XQTFQQTNMaDRjOXRsSXc3a2pBdGxNcHhhSzNDY1d4SHphV2dNYmlKbVltamNmTkFQT2g4Z3ZjYnc0dnA1QVlQVE9OZzBpdHdLV01wZVdPV0sxblZnR0c0QlBZVWtiNUpLYXp0UDduSVlaYUU2R2RjdTBKSGx4NkpkY2FDM0lLa2c3QVFKUFI1Z0pPNldscG45VlplSDNWcXljZm03Qmp3SVRVNm5HRkdva1JEa2phQzA4UFM2eDBSbVFiamFBenhwV09kR3NtZDBfZXREalBsZHpnR0xDODFmbUtEUXdrOTRZVlVNWVJSdkVKTUI2THZTU2wwTkZ3dFlQSTg2bnZpQzQ3Vy15YjJzR2RadERhM0RUcWQ1dENmZ1lLcjhrVTJ6ZUhiUmE2aGVRbFZpWHNfQ3RqUEpwTUJQVGNIMjl1SFl4bG1Rb1NzanZ2WS1Qd1g5Z0dTazg3UlRxd09hMjFDRnBNOE5ZZ09SSG5CQklHNHRRX3FnY2FQVWJzM2I3VENIeW1iY3ROY01nOG1Ud3hUMkQzZlNPTTF0Wk9pTmlqdzVQTWdkUkdqWmxyVktGdG1jZkEwdVVJcGZza0RYaXFLVV9LYkcyQnRfLW1QNEtDQmJKdW5pQlNhTTVfZUhmM0RZRnBsV2VQMk9WOU1oVFozUEtqdmM4bVkteDVXX2ZLYmtJRUZpSG5teXVhTkhHQWNVZlFJd0xtbkVpSFBITUVNczZaX0RaeWIzSVdVMHJEQlVPY3luRG1ROGR1R1dfT0I4WFBPOXMtSktuVERSWmREVUVFMUROVHRPSnhKaVVSbUVmUGZFYVBQZTQtWldjZjNN?oc=5",
-      "source": "ข่าวภูเก็ต",
-      "category": "นวดไทย",
-      "region": "ในประเทศ",
-      "topic_page": null,
-      "image": null,
-      "summary": "ภูเก็ตดึงสุดยอดนักนวดทั่วโลกประชันฝีมือ ยกระดับมาตรฐานวิชาชีพนวดไทยสู่เวทีโลก&nbsp;&nbsp;ข่าวภูเก็ต",
-      "date": "2026-09-09",
-      "id": "8128db3d49f71e648e98663378b53a2b"
-    },
-    {
       "title": "Efficacy and exploratory treatment-response modeling of acupuncture for acute migraine based on DIA proteomics: a study protocol for a randomized controlled trial - Frontiers",
       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSURHR3cxNk80cjRvNGxYSVFSN3lUeE5yZjFWcGpKcTkxSEJKUFdWRTBXZWNUbUpBSkdSTFZnOWlYU2xQVVJ6LWQteFhQdW9CVE5DeFdGeWpQQmNmdnl4blkxb2FqaTRqVXJHc05IbUhNX3REYUxXVllnZjJ1Sml2bGNQOG9ocjBELWpUeW9B?oc=5",
       "source": "Frontiers",
@@ -1231,18 +1211,6 @@
       "summary": "Efficacy and exploratory treatment-response modeling of acupuncture for acute migraine based on DIA proteomics: a study protocol for a…",
       "date": "2026-09-09",
       "id": "df4c01d9244a8be68e30100c4808a09d"
-    },
-    {
-      "title": "ยกระดับนวดไทยสู่เวทีโลก “NewMA Asia Massage Championship 2027” ครั้งที่ 2 รวมสุดยอดนักนวดทั่วโลกประชันฝีมือ 22–24 มกราคม 2570 ที่ ม.อ.ภูเก็ต พร้อมปั้นคนรุ่นใหม่ขับเคลื่อนอุตสาหกรรม Massage & Wellness วันที่ 8 กันยายน 2569 โรงพยาบาลการแพทย์แผนไทยสงขลานคริ - Facebook",
-      "link": "https://news.google.com/rss/articles/CBMi-gRBVV95cUxOcTRWY2hJaHY1RjVTSU82V180TGhWRGx1OHA3QkhYaTZsY2xzcXJlU3U3dG91ZGlTQXViYTdCVzR5a2w5dU9aMVBGemlHN0RvQ01wcmNmNWIwWFgxNHVDZ1VoaXRxQWY3VlRINElveUd1STFEUllWQW1rMk1sbzZxLWNZZlZqNklULXZvaWF1Rjh1dlFxLWM2Y3hRM0xpamJZSm13QVE3SEw1NnZKSUFjZV9jNWR2Z2J0Tm1sSm5XeEthOWlwUkFqUUZ1b2dZVXhVbXdDbDVhMGY5NC1HbS1GdHdna3R1MElTcmJ4NDNQOUpsMFJwbDhHVjJ1Q090VmRDeW00OGZ2U3d2NVlCUjJyaHo5eTk4Y2poMDI5RDBwS2JfazZvR2tjdlFNUzZ5bjRuMDNmdGdhM2RCVGNBSmNaaUk5ZHhyUTFNV0dRcHZlbXFmd3d3MHNOYmZvaWNOSE50Q3VyWDN2eTBwMTBKQU91TFk5LXRJVVF2bDFUWkF3bERtYUtEc1FpaEhWNl9jcUhRSlpVWjd5T3ZWa0FsenBlUUJ6VVVDWVQ1WTIyNE53VEx5RU45Z0hXRDNvSFE3YTZKUlQtRXl3b0lOMnc2cTRjVThReS11Um9ORUZMSXJ2ejZkOU1aeU9UTC1LWVRWemFNeDl5R0d1VzVXSlA3TW5TNzJnOTdnbGV0emdNTFlYNTdpY1U0aEpEc2RGYkNPV3I3NGJnOWdGZjJYT2pZMVg3R1VBSnp3TlBaWXVOZ3NDVGo4Z1FMbTR5T0Z6QzlVTjFLd3ByYXhzaHgwVk9nMFNKLVh4NzlyUkdzaHBBYlBibjVtQTgtZ0p2QzZB?oc=5",
-      "source": "Facebook",
-      "category": "นวดไทย",
-      "region": "ในประเทศ",
-      "topic_page": null,
-      "image": null,
-      "summary": "ยกระดับนวดไทยสู่เวทีโลก “NewMA Asia Massage Championship 2027” ครั้งที่ 2 รวมสุดยอดนักนวดทั่วโลกประชันฝีมือ 22–24 มกราคม 2570 ที่…",
-      "date": "2026-09-08",
-      "id": "43bd65eac5ed720b29d72d347b8ae56a"
     },
     {
       "title": "เปิดฉากแล้ว “มหกรรมนวดไทยและสุขภาพนานาชาติ 2569” ผนึก 10 องค์กรจาก 8 ประเทศ เดินหน้ายกระดับนวดไทยสู่เวทีสากล - เดลินิวส์",
@@ -1257,18 +1225,6 @@
       "id": "a785fd7b4b0c0058151d76d9b7a56209"
     },
     {
-      "title": "Spa weekends: Where to go in Europe for a relaxing wellness escape - Euronews.com",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRTVQNjI3NE5LajJQcU1oaTFndlZTS05wZUdBVjJNQ1ZqWXQwRjhpUTJGQzhhdngwVmlMZGQ1RlhoU01RQ1J1Y241b2pZN1ZLSUtHX19sOU82UTdlOXg1QmozeFg1ZUplVkdscVdBQllSMjNUdGd2WnJaSzg1MTk4aGdXUHdHT01ydUlhVG8xR1Qza2dLdHhMRzFXbDlkNUNzeFpR?oc=5",
-      "source": "Euronews.com",
-      "category": "สปา",
-      "region": "ต่างประเทศ",
-      "topic_page": null,
-      "image": null,
-      "summary": "Spa weekends: Where to go in Europe for a relaxing wellness escape&nbsp;&nbsp;Euronews.com",
-      "date": "2026-09-01",
-      "id": "be0d2d31a6885f222116a12214f08a9d"
-    },
-    {
       "title": "Unite Us Names Greg Fitzgerald Chief Technology Officer to Accelerate Progress Toward Integrated Health and Community Care - Business Wire",
       "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQb01JdHA1NXItTy1WSmpjbXVQVVotODVHYmJpQ0IyeldsX3Zyc2dDbVlfbTdvcjd2cl9aV2paaExoSmRZaEg2TEIzMERWUGtBRzJDY19QbWwxMV9QLVhjMzFGNFpfVnZGS29ueHIycG5Dek1DWjNQVWo3SEdzN2lhSzZhVFVHejVEZFZYcnlYT0kzanJjdUpPYVBRZDJaYmIzQ0RaOVgxMFhlZmRROWt2bjRhZ0J3RDJjX0RLZU5VZnFCaHBWNkJOUnZFWm5HNVl1ZXFqZExiZWVUWFVjT1ZMZ1pIek9tVG4wd0JTd1NsZWFFbVAxdGJuR1hvVTRWOGRWbUdNc3pOTG91OGc?oc=5",
       "source": "Business Wire",
@@ -1281,16 +1237,16 @@
       "id": "11013db1ea2f765c5ee6c77a1f1e144b"
     },
     {
-      "title": "Precision acupuncture for chemotherapy-induced peripheral neuropathy: multitarget mechanisms and integrated clinical translation framework - Frontiers",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbGwzT3RxalFLUm11b2h6Uk5TdzZfVGJZaFJiU3VXQmhsQXhwcXh0dWowcnlXNS1vbUkzRjU5Vmt5MHdsQkx0b2daRV80RTYtWlJmSnprNXRNXzRUeGZmdWNTR1JZNzJCN256MUtpak9RazNUcDd2VDM5Nng2ZDRzN0dxc2cyVF9veDB5b1N3Ymg?oc=5",
-      "source": "Frontiers",
-      "category": "ฝังเข็ม",
-      "region": "ต่างประเทศ",
+      "title": "เปิด 3 นวัตกรรมสมุนไพรไทย สู่ตลาดมูลค่าสูง ตอบโจทย์ตลาดยุคใหม่ - bangkokbiznews",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBCWE42TXJEcVZCM053b3VNcXVSeEpaXzlVOGRtYTQxLXFPNmRBbVB2ZWZNS3JlZnhNUndKMFllTm9UMHlJQmp2V2xKaTlvTGFkN3Rubk4wMkZqR2lhd3N6SlB4N3lTTzg?oc=5",
+      "source": "bangkokbiznews",
+      "category": "สมุนไพร",
+      "region": "ในประเทศ",
       "topic_page": null,
       "image": null,
-      "summary": "Precision acupuncture for chemotherapy-induced peripheral neuropathy: multitarget mechanisms and integrated clinical translation…",
-      "date": "2026-08-31",
-      "id": "9a34d17d4b1a72038c16a94db5800dd2"
+      "summary": "เปิด 3 นวัตกรรมสมุนไพรไทย สู่ตลาดมูลค่าสูง ตอบโจทย์ตลาดยุคใหม่&nbsp;&nbsp;bangkokbiznews",
+      "date": "2026-08-27",
+      "id": "a43350849c5e82828cc31f69ae77a56e"
     },
     {
       "title": "นับถอยหลังสู่ “มหกรรมนวดไทยและสุขภาพนานาชาติ 2569” ยกระดับนวดไทยสู่เวทีสากล - spacebar.th",
@@ -1365,18 +1321,6 @@
       "id": "c5ed51f18f1cb8be9a77b6f157d4dd61"
     },
     {
-      "title": "รอบรั้วการตลาด : สธ.เตรียมจัดมหกรรมนวดไทยและเวลเนสแห่งชาติ 2569 ครั้งแรกของไทย - thairath.co.th",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1WRThFTjdUeXROM0thNGZxWHJ4WDVjbW90NVVuMkFEdkhHTTRaX3M2S3MteVdLTEJ6T2tEeW11WlJSVWRrampLa2U2Y0M4RGNGck1xZGRKSkxCa0ZFODI2Ry12b0V5YmR2Um1CdVJqZ3NMdndG?oc=5",
-      "source": "thairath.co.th",
-      "category": "นวดไทย",
-      "region": "ในประเทศ",
-      "topic_page": null,
-      "image": null,
-      "summary": "รอบรั้วการตลาด : สธ.เตรียมจัดมหกรรมนวดไทยและเวลเนสแห่งชาติ 2569 ครั้งแรกของไทย&nbsp;&nbsp;thairath.co.th",
-      "date": "2026-08-14",
-      "id": "b5d52914f7fb682e53c63dbd384f0367"
-    },
-    {
       "title": "An Acupuncture Clinical Practice Guideline Dataset for Enhancing Clinical Usability - Nature",
       "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE13VzJYdm9CSnFYZTNILXJyMW1RdW4zcEZ1emZDNWRHYXY1YjFDcVF3RWpxZnRxdE5sNFJBZUtuQl9PU3NlWmNyY3p5Z2prMk9KdVVuaTFKSG9pZzYzUndz?oc=5",
       "source": "Nature",
@@ -1413,28 +1357,16 @@
       "id": "cfd5ec173002afd7f348d5e9eb211b93"
     },
     {
-      "title": "กรมแพทย์แผนไทยฯ ปั้นผู้ประกอบการกัญชารักษารุ่นใหม่ ยกระดับมาตรฐานธุรกิจสู่สากล - Matichon Online",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5WOVVvODBhRWtVVHdSeTg3dVFaRnc3QnA4bHk3dzJLNnpGdmdVOUJHSEF4aUVINFIxbTZOWW1iU0hzNlJSOWI3Z0x6V3psYVY5V0djMXFhWTcwX0l1WWJMUGlNWktGQ0tXeWc?oc=5",
-      "source": "Matichon Online",
-      "category": "แพทย์แผนไทย",
-      "region": "ในประเทศ",
+      "title": "How Wellness Tourism Is Changing The Way People Experience Travel - The Costa Rica News",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNbVhydXRtcU9rVUkxbVdXNGRmTlhKeGNlemJNeTgwRnlzNWpFUUd2WTZFREQwYkZiWngyVzE0dlh4Qk1sQWNKdHM0SmdvMVpvM1FibFVUejM0c2xJNTQ3dkI2LWZKQkNrM0plS25qM3NWNUhpcHc3bkhWajQ2S09LUjRMTlE4MEVCb0h5bE9DRE9mamJnbGJMRFVYOA?oc=5",
+      "source": "The Costa Rica News",
+      "category": "เวลเนส",
+      "region": "ต่างประเทศ",
       "topic_page": null,
       "image": null,
-      "summary": "กรมแพทย์แผนไทยฯ ปั้นผู้ประกอบการกัญชารักษารุ่นใหม่ ยกระดับมาตรฐานธุรกิจสู่สากล&nbsp;&nbsp;Matichon Online",
+      "summary": "How Wellness Tourism Is Changing The Way People Experience Travel&nbsp;&nbsp;The Costa Rica News",
       "date": "2026-08-10",
-      "id": "0b1805b4d645e8b79f1e913a96450858"
-    },
-    {
-      "title": "สธ. ปั้นผู้ประกอบการกัญชาทางการแพทย์รุ่นแรก ยกระดับมาตรฐานธุรกิจสู่สากล - Thansettakij",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5GemV6elppYnJFb2pSRTdKSThUUmo2M0dYeldPVlkwdHd1OU9WY09KUnQ5M2FTTkk1bDRDZk8telpoTGU3bHBCdjQ5ZzJ4ZEdWMEYzVk9uU0NJc0dCdFNmajdPdlpfS2FQbHc?oc=5",
-      "source": "Thansettakij",
-      "category": "กัญชา / กัญชง",
-      "region": "ในประเทศ",
-      "topic_page": null,
-      "image": null,
-      "summary": "สธ. ปั้นผู้ประกอบการกัญชาทางการแพทย์รุ่นแรก ยกระดับมาตรฐานธุรกิจสู่สากล&nbsp;&nbsp;Thansettakij",
-      "date": "2026-08-10",
-      "id": "957fdf62e2c4f74d25d04f6023af4cb6"
+      "id": "c4f648310e59fc1e5f50fb242bac673c"
     },
     {
       "title": "ข้าราชการเจอออฟฟิศซินโดรม เบิกค่านวดแผนไทยจนงบฯ พุ่ง กรมบัญชีกลางจ่อคุมเข้มการเบิกให้รัดกุม - SondhiX",
@@ -1653,18 +1585,6 @@
       "id": "3799cf1c97e229d490fa641dbbe9dd00"
     },
     {
-      "title": "พัฒนา ย้ำกัญชาทางการแพทย์เท่านั้น ดัน พ.ร.บ.กัญชา กัญชง คุมเข้มตั้งแต่การปลูก เตือนลอบขนออกนอกประเทศเสี่ยงคุก - thestandard.co",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5ONFpMUGh2OURIdkQ2dXJacVJTZmI3OUZUUDNURG13OUUxX2N6dlhEVk9ZMGtxbERWSzhkR01KZkZsdXRJOEg5WVYwY1BCek03NEtESGozc1ExZFA3R05TeDBFS2doVHFWWWthWFY1aw?oc=5",
-      "source": "thestandard.co",
-      "category": "กัญชา / กัญชง",
-      "region": "ในประเทศ",
-      "topic_page": null,
-      "image": null,
-      "summary": "พัฒนา ย้ำกัญชาทางการแพทย์เท่านั้น ดัน พ.ร.บ.กัญชา กัญชง คุมเข้มตั้งแต่การปลูก เตือนลอบขนออกนอกประเทศเสี่ยงคุก&nbsp;&nbsp;thestandard.co",
-      "date": "2026-07-07",
-      "id": "1440db3480346ba1d4aa8f6db2cecdd6"
-    },
-    {
       "title": "รมว.สธ. ลุยกัญชาการแพทย์ เตรียมคลอด พ.ร.บ.กัญชา คุมตั้งแต่ปลูก รับมีเล็ดลอดร้านเถื่อน - Matichon Online",
       "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5JVkNIeTVFVlBLajgtYm95c2lwX1Q0Vnh5Y3hZQ1JmakdYRy1OTU9aSDhBeUVERDI4Y2tIMFBCYnY1X3A5aDBkLWxYSURGQk9XYk5fczN2WWc?oc=5",
       "source": "Matichon Online",
@@ -1677,14 +1597,26 @@
       "id": "e720c910f4c9ab67885ef531e6beabc0"
     },
     {
-      "title": "มธ. ปั้น 'แพทย์แผนจีนนานาชาติ' ดันไทยลุยตลาดโลก ชิงเค้ก 5.5 แสนล้านดอลลาร์ - thaipost.net",
+      "title": "พัฒนา ย้ำกัญชาทางการแพทย์เท่านั้น ดัน พ.ร.บ.กัญชา กัญชง คุมเข้มตั้งแต่การปลูก เตือนลอบขนออกนอกประเทศเสี่ยงคุก - thestandard.co",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5ONFpMUGh2OURIdkQ2dXJacVJTZmI3OUZUUDNURG13OUUxX2N6dlhEVk9ZMGtxbERWSzhkR01KZkZsdXRJOEg5WVYwY1BCek03NEtESGozc1ExZFA3R05TeDBFS2doVHFWWWthWFY1aw?oc=5",
+      "source": "thestandard.co",
+      "category": "กัญชา / กัญชง",
+      "region": "ในประเทศ",
+      "topic_page": null,
+      "image": null,
+      "summary": "พัฒนา ย้ำกัญชาทางการแพทย์เท่านั้น ดัน พ.ร.บ.กัญชา กัญชง คุมเข้มตั้งแต่การปลูก เตือนลอบขนออกนอกประเทศเสี่ยงคุก&nbsp;&nbsp;thestandard.co",
+      "date": "2026-07-07",
+      "id": "1440db3480346ba1d4aa8f6db2cecdd6"
+    },
+    {
+      "title": "มธ. ปั้น 'แพทย์แผนจีนนานาชาติ' ดันไทยลุยตลาดโลก ชิงเค้ก 5.5 แสนล้านดอลลาร์ - Thaipost.net",
       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0ySFU5a1RvLUlJWFJiNXc0b1B5TGZpVkhXQ0w3Qzc0SERVaFpBT19fWTFLaEdsMkZZUlZjMF9BQk1rTWRlOGxNTjFDeEFwVm5GQW9RZFJmc3UwUQ?oc=5",
-      "source": "thaipost.net",
+      "source": "Thaipost.net",
       "category": "แพทย์แผนจีน",
       "region": "ในประเทศ",
       "topic_page": null,
       "image": null,
-      "summary": "มธ. ปั้น 'แพทย์แผนจีนนานาชาติ' ดันไทยลุยตลาดโลก ชิงเค้ก 5.5 แสนล้านดอลลาร์&nbsp;&nbsp;thaipost.net",
+      "summary": "มธ. ปั้น 'แพทย์แผนจีนนานาชาติ' ดันไทยลุยตลาดโลก ชิงเค้ก 5.5 แสนล้านดอลลาร์&nbsp;&nbsp;Thaipost.net",
       "date": "2026-07-04",
       "id": "525d2d86d43d91d1c1692790771bec05"
     },
@@ -1761,7 +1693,7 @@
       "id": "5e923853bedefd95ec259889319436f6"
     },
     {
-      "title": "รัฐบาลเดินหน้าจัดระเบียบ \"กัญชาทางการแพทย์\" เผย ตรวจร้านกัญชากว่า 1,200 ร้าน รัฐบาล เผย ผลงาน 1 เดือน ประชาชนโทรปรึกษา 200 สาย อ่านข่าวต่อในคอมเมนต์ #รัฐบาล #จัดระเบียบ #กัญชาทางการแพทย์ #FM91 - Facebook",
+      "title": "รัฐบาลเดินหน้าจัดระเบียบ \"กัญชาทางการแพทย์\" เผย ตรวจร้านกัญชากว่า 1,200 ร้าน รัฐบาล เผย ผลงาน 1 เดือน ประชาชนโทรปรึกษา 200 สาย \n\nอ่านข่าวต่อในคอมเมนต์ \n\n#รัฐบาล #จัดระเบียบ #กัญชาทางการแพทย์ #FM91 - Facebook",
       "link": "https://news.google.com/rss/articles/CBMixwdBVV95cUxNbjVqZnJDcDFnNTJfekZSaGtZZUlONC1ydDBVeGhwVXdIZnF4cU5odEdTVXVaaVltNXRxLW9WN2swVWVTaWx5Nlo2dmZsNHJTOXB4bU1ZNHQzRXpmalNhbS1UMTN0MTBQSmsxajhLdktJcnZ6Y0tud2RPSmNNaTZYQzhncGxPSzZLb25BZWVRaW96RlJhRVlIdUlmUWNndEstSXFRZUp2WFQyTjg5WjVwLXV4ZmZXMVJkQjk2QXdBbXI5R1diOGV3OTN1UEdDVG1pMzF5bTBTQVlvSWVSLXBSQzI3b1V3Z1FWVGhXcTdvYVM2Vmt4OGxFT1NGVnBSelcyQzdROGdJUUJSak9kZWZqWUJFc21VZmxqckpicE9tNWhuaGQ4QmMzUVZPU25WbFNJOEpmdUphTlF1azBNbWNBcDRRWXkzaFkwSFUwS29nSEx1NlRiM3pzM2xXTWpvMzNKZnRmQlAtSlhhMlR4dkFpTTFudExpTE1RVGZ4NHE5Z0x5N0FELVo5UE04R3JkeTBib01QRV9hTXVjNkVwTXZTQ2dEYkhwSHlmd0ZvSlo1TzlsMVpKTGlhUWxTM09aMHRlcElVaWZ2N2MySUVpcmlXTnQ0TXYzT2tXT3R1V29rUFhJTzk3WHRTWk04UV9ZTXlEbWpueFY4Njc5VG1MdmNiSUpOLUtZM2ZoekxPMldNSUR6MWVpUVJDQ21fak9zdGxaYnlxR245eW51NVhMRFRPZTBGNEdrV2h5VVdIQXRIQXhTRGlCeGZWTjBNMDBlbGR6cS1IZ1BMVzB3cUU1eXVxc0RKdkR2cVhjTGx5NFJxUFlUWGZVdnBmNEZfSTBaU01UVV9zaFRxczR1YzFYbUMwNUxpOFhPdnRhWWprSS1idmZCdmFYU2hJZU5Xa3psS0pQNnpUd1U2aXhkSE43cC1lZlE1NGh0LWFleVMtakpSajB5Q3E1VGNPMXUzZ2JXRTVxdEdwUEMyYnkwd2ZXMUpnYWtPLUllZnJfSFhLdzV1UDVJM3FDUkkzdDd0NFo0Tzd1X0MyV1lkUThEbE5fZ1JLTV9DWm5nQ3Z5WmRwMW5zbDZIVXJxYWhNOS1UUHhuTXVPUk0tWENJQzJMS3J0aGhjZFhjd2JYbmZaMVZCU19KRkg4TE02eS1JTjVlOXo3bzV5MURlWDhlN3lDdXZpRGRqTkZ4WTRKWjB5RUxjSkt0QXotbkVPeEhDVjBsWmR0bEdKSWNpTk9sNzgxVkt5NGhVVFpZeU1BNzd6MC0ybjNJRVY0RG85ZlEw?oc=5",
       "source": "Facebook",
       "category": "กัญชา / กัญชง",
@@ -1771,18 +1703,6 @@
       "summary": "รัฐบาลเดินหน้าจัดระเบียบ \"กัญชาทางการแพทย์\" เผย ตรวจร้านกัญชากว่า 1,200 ร้าน รัฐบาล เผย ผลงาน 1 เดือน ประชาชนโทรปรึกษา 200 สาย…",
       "date": "2026-06-19",
       "id": "653262a360ebd08ff5c9206919c22e48"
-    },
-    {
-      "title": "กระแส Wellness หนุนโอกาสผลิตภัณฑ์สมุนไพรและสปาไทยในตลาดออสเตรีย - กรมส่งเสริมการค้าระหว่างประเทศ (DITP)",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1CemFRTjdQR2ZGSmxWX3lWRllLMzBEYzdXSFlncWhRNldpUnRDdGFsdjNqWE5kU1haMk1NT0F2NTBBVGFnaVhIOXF4NlZoLTl1cm1XZ1BDRGdCVkJKVlNKMzJB?oc=5",
-      "source": "กรมส่งเสริมการค้าระหว่างประเทศ (DITP)",
-      "category": "สมุนไพร",
-      "region": "ในประเทศ",
-      "topic_page": null,
-      "image": null,
-      "summary": "กระแส Wellness หนุนโอกาสผลิตภัณฑ์สมุนไพรและสปาไทยในตลาดออสเตรีย&nbsp;&nbsp;กรมส่งเสริมการค้าระหว่างประเทศ (DITP)",
-      "date": "2026-06-18",
-      "id": "d954d1a33fc02ce854e57a8ece47695f"
     },
     {
       "title": "ปลุก Soft Power ไทย เจาะไลฟ์สไตล์คนเมือง ดัน “สมุนไพร” สู่ตลาดสุขภาพโลก - Thai PBS",
@@ -1821,6 +1741,18 @@
       "id": "e43e273647d3123195808285a02063fa"
     },
     {
+      "title": "กรมแพทย์แผนไทยฯจับมือ กทม. - ตำรวจนครบาล ลงพื้นที่ถนนข้าวสาร สื่อสาร มาตรฐานกัญชาทางการแพทย์ เน้นกำกับดูแลตามกฎกระทรวงใหม่ ปี 69 - สำนัก สารนิเทศ",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9kckZFQVdfNzVWUDZON1NkSk9sMm9CYUN5ZEM3bExXZUQ4QVdUeUMwblpNMXE3TDlYVF9ZMTlnc2VLVldqaXdsOXBQNHdnZWJSb3pYZkVrR3p2QQ?oc=5",
+      "source": "สำนัก สารนิเทศ",
+      "category": "แพทย์แผนไทย",
+      "region": "ในประเทศ",
+      "topic_page": null,
+      "image": null,
+      "summary": "กรมแพทย์แผนไทยฯจับมือ กทม. - ตำรวจนครบาล ลงพื้นที่ถนนข้าวสาร สื่อสาร มาตรฐานกัญชาทางการแพทย์ เน้นกำกับดูแลตามกฎกระทรวงใหม่ ปี…",
+      "date": "2026-05-22",
+      "id": "c00151c032f864489736228b50c1e720"
+    },
+    {
       "title": "Sleep tracking and longevity claims: The new era of wellness retreats - BBC",
       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUllhWERQWEhTRzFSS3lGM3FkR3lYYmFPMGVad3g2ZUdaamFha0w3dXNfZEpZR2Z1X0FHWFh3clBYTkNEbmdkODRrazlnSE45eUU2UkN5aWZWN3pDbXhMMW9JTktvSl93cU1BdGdxZDNGRmw3VW5lQTlTMWZUajRjQ1ZDb1NRRHIz?oc=5",
       "source": "BBC",
@@ -1845,6 +1777,18 @@
       "id": "8820fb090c02fb4920ef83586b2d2d82"
     },
     {
+      "title": "ฮือฮา! 22 ประเทศร่วมชิงแชมป์นวดแผนไทยระดับโลก | The Better - LINE TODAY",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9VdGhRczR2VTNHTjI3OHo5ZWtfajJjTjBPRG5nT1I0RVFuYW1nWWhkTkVFU3ZTSktLYzlRbmxtU201YVp2dnpSRGtMcU1vMlNUN2pxZ1Bn?oc=5",
+      "source": "LINE TODAY",
+      "category": "นวดไทย",
+      "region": "ในประเทศ",
+      "topic_page": null,
+      "image": null,
+      "summary": "ฮือฮา! 22 ประเทศร่วมชิงแชมป์นวดแผนไทยระดับโลก | The Better&nbsp;&nbsp;LINE TODAY",
+      "date": "2026-05-18",
+      "id": "c3d19ee3f732c62e7b8bda8673ab24de"
+    },
+    {
       "title": "‘SNPS’ ชู ‘ปลูก-ปั้น-เปลี่ยน-ปัน สร้างสารสกัดสมุนไพรไทยมูลค่าสูง ด้วยมาตรฐานวิทยาศาสตร์ มั่นใจ JUMP+ ช่วยต่อยอดสร้าง S-curve ใหม่ - ThaiPublica",
       "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBwazBtUWRlT1YzN3hadHRXaEVTMXdTME9kX1I1QUJNZF81cEQtSXVMUzFVbUthUmJEWllKTEpONjNxU0Raa3ZIZ05NZUNnbW10S18zRWVibGI1OTBacTdXbg?oc=5",
       "source": "ThaiPublica",
@@ -1855,6 +1799,18 @@
       "summary": "‘SNPS’ ชู ‘ปลูก-ปั้น-เปลี่ยน-ปัน สร้างสารสกัดสมุนไพรไทยมูลค่าสูง ด้วยมาตรฐานวิทยาศาสตร์ มั่นใจ JUMP+ ช่วยต่อยอดสร้าง S-curve…",
       "date": "2026-05-15",
       "id": "690ac66ccf100826240a7aee4fff7f25"
+    },
+    {
+      "title": "กรมการแพทย์แผนไทยฯ ยกระดับคุมเข้ม “กัญชาทางการแพทย์” ปรับโฉมร้านจำหน่ายกัญชาสู่สถานพยาบาล สร้างความเชื่อมั่นความปลอดภัยทั่วประเทศ - สำนัก สารนิเทศ",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBSVDh2MDFBSUQ5Z0F3SW9ncGYySF9zZHhWdGo3dnFwemFjYnRieGM5TlA5dG12bkxrRzNtRDg1Q3NOM3A2ODRmN1VzV2xYTG9DVGliT25FRFRYUQ?oc=5",
+      "source": "สำนัก สารนิเทศ",
+      "category": "แพทย์แผนไทย",
+      "region": "ในประเทศ",
+      "topic_page": null,
+      "image": null,
+      "summary": "กรมการแพทย์แผนไทยฯ ยกระดับคุมเข้ม “กัญชาทางการแพทย์” ปรับโฉมร้านจำหน่ายกัญชาสู่สถานพยาบาล…",
+      "date": "2026-05-15",
+      "id": "6b6fe680726ba2550eff802932e7bd3b"
     },
     {
       "title": "A triaxial benchmark for assessing responses from large language models in traditional Chinese medicine - Nature",
@@ -1903,6 +1859,54 @@
       "summary": "Futuristic Medical Education and Integrative Medicine: A Global Perspective&nbsp;&nbsp;Sage Journals",
       "date": "2026-05-06",
       "id": "b101bfebb882a20102dd3466f8acac5f"
+    },
+    {
+      "title": "รัฐบาลเผยหลักสูตรนวดไทย โพธิ์-ล้านนา สู่เวลเนสสากล เปิดอบรมรุ่นแรกปลาย พ.ค. 69 - thairath.co.th",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9jS2dEMkN0QXF4SnAteUUtNmdjQzk2S05WcHdZQ0FXaUo2bnVpNTk2bjNsTHhmUUE2bjA0QjZkZm5sNHFwTS1WcnpZTzd3QmFPY3R6d2ZYMnlpMUE?oc=5",
+      "source": "thairath.co.th",
+      "category": "นวดไทย",
+      "region": "ในประเทศ",
+      "topic_page": null,
+      "image": null,
+      "summary": "รัฐบาลเผยหลักสูตรนวดไทย โพธิ์-ล้านนา สู่เวลเนสสากล เปิดอบรมรุ่นแรกปลาย พ.ค. 69&nbsp;&nbsp;thairath.co.th",
+      "date": "2026-05-04",
+      "id": "9fa3b54eb9b766b35cbbc3617bfefa95"
+    },
+    {
+      "title": "Seeking rest and relaxation? Bulgaria taps into the wellness trend as spa tourism rises 15% - Euronews.com",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQQ3hMSGIwTV9zVEtucVVVbnVoMW1pTmE5bHJnUllRX2ZWSnZObXZ1ZXg3YmY1YlVqYUJBaGszUzAyMWxKQkd6N2pPazNIV040QU5lSy13YjN0YkhfQngwSkEwT0pxaVpMd3A4UHV0M2UzR3ZoVm95REgyRXJ6a2hnd1puQTdMb3JGOGpEQlRGZHBJazlhTTFycU1aSFQ5cTBpMG45QUVPYUlza2poZVBQT3U0ckNBajRNTlF3YmxuU2FaWEU?oc=5",
+      "source": "Euronews.com",
+      "category": "สปา",
+      "region": "ต่างประเทศ",
+      "topic_page": null,
+      "image": null,
+      "summary": "Seeking rest and relaxation? Bulgaria taps into the wellness trend as spa tourism rises 15%&nbsp;&nbsp;Euronews.com",
+      "date": "2026-04-16",
+      "id": "46baf42ed57d697870c4ee5ba4ab656c"
+    },
+    {
+      "title": "Best Luxury Hotels for Wellness Travel as Tourism Hits $900 Billion - Forbes",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMVRiYjgwTG1aZkFHZHJVS1dwRElmaUZac0NfQ2VUY1lxZnpIWWgwNnVGZ0tLYkw3NVVKci0tUUdaYi0xOVUtUG5mODFhV3BBWWxuQm5sUUktcnBfZGI0anBJRDVoTFU2QXlKNXBCVHlDVWI1bjJ4REtNRi1EbmFIM0w3eERwUE8yZTZ5VzRRZk5zTFFUM200UGhlcFVrVllJVkFmSjQ3SW50WmFGSjE0Ml9kY3dXNk9IWVJxWW52NA?oc=5",
+      "source": "Forbes",
+      "category": "เวลเนส",
+      "region": "ต่างประเทศ",
+      "topic_page": null,
+      "image": null,
+      "summary": "Best Luxury Hotels for Wellness Travel as Tourism Hits $900 Billion&nbsp;&nbsp;Forbes",
+      "date": "2026-04-15",
+      "id": "137342391f5d3161dd15852b10d041bb"
+    },
+    {
+      "title": "Union Ministry of Health and Family Welfare Hosts First BRICS Health Working Group Meeting 2026 in New Delhi - www.pib.gov.in",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9vSnhjTUxKT3NIcjhZYkJxQ3VRcTNDNkFfWFljRUNtYnU4ZUF5ZEtFVHUwV0RoazY0UWlTaktHTXJHRjVxLW5tOENaV2lVSXNsQkV1R3EtOHFodGRnd3lwT1hsc0M3a1NBSzlVWENjMi1hV0MzWmZBX2pB?oc=5",
+      "source": "www.pib.gov.in",
+      "category": "ข่าวสุขภาพทั่วไป",
+      "region": "ต่างประเทศ",
+      "topic_page": null,
+      "image": null,
+      "summary": "Union Ministry of Health and Family Welfare Hosts First BRICS Health Working Group Meeting 2026 in New Delhi&nbsp;&nbsp;www.pib.gov.in",
+      "date": "2026-04-15",
+      "id": "f042ba2c7295c6e8235360db03e4a41f"
     }
   ]
 }
