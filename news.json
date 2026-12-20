@@ -1,48 +1,44 @@
 {
-  "updated_at": "2026-12-19T22:52:10.121648Z",
+  "updated_at": "2026-12-20T04:18:22.776074Z",
   "total_items": 150,
-  "source_count": 91,
+  "source_count": 88,
   "sources": [
     "ANTARA News",
     "American Spa",
     "Army.mil",
-    "Bangkok Post",
     "Bioengineer.org",
     "Business Research Insights",
     "Business Wire",
-    "CRI.cn",
     "Condé Nast Traveler",
     "Cowboy State Daily",
     "Daily Excelsior",
     "Detroit Free Press",
     "Dove Medical Press",
+    "EMJ",
     "EurekAlert!",
     "Facebook",
     "Fortune Business Insights",
     "Frontiers",
-    "Future Market Insights",
     "Hfocus",
     "Hfocus.org",
     "Hospitality Net",
+    "IBISWorld Reports",
     "Katie Couric Media",
     "LINE TODAY",
-    "Manila Bulletin",
     "Marketeer Online",
     "Matichon Online",
     "Medscape",
-    "Memorial Sloan Kettering Cancer Center",
     "MoneyWise.com",
     "Nanyang Technological University - NTU Singapore",
     "Nation Thailand",
     "National Geographic",
     "Nature",
     "Oncodaily",
+    "PR Newswire",
     "Pace University",
     "PhocusWire",
     "Policy Watch",
-    "Pulmonary Hypertension News",
     "Revista Merca2.0",
-    "SNS Insider",
     "Sage Journals",
     "Sanook",
     "Science Partner Journals",
@@ -59,7 +55,6 @@
     "The Sun Nigeria",
     "Travel + Leisure",
     "Travel Weekly",
-    "UC Irvine News",
     "UIC today",
     "UroToday",
     "VOI.ID",
@@ -76,6 +71,7 @@
     "springermedicine.com",
     "thaitabloid.com",
     "thansettakij",
+    "thestandard.co",
     "topnews.co.th",
     "www.topnews.co.th",
     "مكتب أبوظبي الإعلامي",
@@ -93,19 +89,20 @@
     "เดลินิวส์",
     "เนชั่นทีวี สถานีข่าว 24 ชั่วโมง",
     "เว็บไซต์รัฐบาลไทย",
-    "แนวหน้า"
+    "แนวหน้า",
+    "国际在线"
   ],
   "category_counts": {
     "นวดไทย": 14,
-    "แพทย์แผนไทย": 19,
-    "ข่าวสุขภาพทั่วไป": 17,
+    "แพทย์แผนไทย": 20,
+    "ข่าวสุขภาพทั่วไป": 15,
     "แพทย์แผนจีน": 23,
     "ฝังเข็ม": 15,
     "เวลเนส": 23,
     "สมุนไพร": 17,
     "สปา": 9,
     "กัญชา / กัญชง": 10,
-    "เทคโนโลยีการแพทย์": 3
+    "เทคโนโลยีการแพทย์": 4
   },
   "items": [
     {
@@ -145,16 +142,28 @@
       "id": "f1be7584f66fc6044229ee1274c1625a"
     },
     {
-      "title": "แพทย์แผนไทย จับมือ สวนนงนุช ปลูกกัญชาทางการแพทย์ ลงนามวิจัยพัฒนาสายพันธุ์ รูปที่ 14 - kapook.com",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBPb3Z5VlRzV1BlZG5VdUVLdU53RWdKeERnT0FGZDE5N19vV2JMY0o1OTB2d0c4bkVzV1RBbU1JR0ZrWXRGTzU0WGJrMHlvZ28zdWl4Y242WlJYbXJZ?oc=5",
+      "title": "การกำหนดมาตรฐานเป็นสิ่งจำเป็นเพื่อให้มั่นใจว่าการแพทย์แผนโบราณสามารถแสดงคุณค่าในระบบการดูแลสุขภาพสมัยใหม่ได้ - Vietnam.vn",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRjhmTTBFVVowRnQycV94dlpPcWJIdXprb0k3YndSTDI5STlPMmh2bWxtekVDWGs1cDBqQ0xzRDNVNXIzeHhLQTA0NGc4N2Q0VGg0Q2dOeDNqZkRlSnktUkF3YTlicUcwRHhJTVozbmZtaGU4Y0JLcGFzMUNMQm11NThsSHR4bzMzYV9VUHNnN1NuWUVDNWNRWWZSZw?oc=5",
+      "source": "Vietnam.vn",
+      "category": "ข่าวสุขภาพทั่วไป",
+      "region": "ในประเทศ",
+      "topic_page": null,
+      "image": null,
+      "summary": "การกำหนดมาตรฐานเป็นสิ่งจำเป็นเพื่อให้มั่นใจว่าการแพทย์แผนโบราณสามารถแสดงคุณค่าในระบบการดูแลสุขภาพสมัยใหม่ได้&nbsp;&nbsp;Vietnam.vn",
+      "date": "2026-12-19",
+      "id": "8ac8e778e57d32c67c3cdd297fd9ae31"
+    },
+    {
+      "title": "แพทย์แผนไทย จับมือ สวนนงนุช ปลูกกัญชาทางการแพทย์ ลงนามวิจัยพัฒนาสายพันธุ์ รูปที่ 11 - kapook.com",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE82QUxSc3BsM3hjZlY4eEhzMldub3NNSzFBTW9CRld5Rl9WQUhjc0tmNFRUUXJxdGF1b3p0WHdleGlLYXNQek1fU3NfVjJUSk1sZkdhNTV5dDlmQVBS?oc=5",
       "source": "kapook.com",
       "category": "แพทย์แผนไทย",
       "region": "ในประเทศ",
       "topic_page": null,
       "image": null,
-      "summary": "แพทย์แผนไทย จับมือ สวนนงนุช ปลูกกัญชาทางการแพทย์ ลงนามวิจัยพัฒนาสายพันธุ์ รูปที่ 14&nbsp;&nbsp;kapook.com",
+      "summary": "แพทย์แผนไทย จับมือ สวนนงนุช ปลูกกัญชาทางการแพทย์ ลงนามวิจัยพัฒนาสายพันธุ์ รูปที่ 11&nbsp;&nbsp;kapook.com",
       "date": "2026-12-19",
-      "id": "b9cb70e8e61a644a22d0586818a80ea7"
+      "id": "a6cd37f4d572ec1ef2b8ac5e0c825446"
     },
     {
       "title": "Exosomes decoded: Tiny cellular vesicles offer a new route to enhance the therapeutic effects of traditional Chinese medicine - EurekAlert!",
@@ -229,18 +238,6 @@
       "id": "4f6307f666f3e52fd7700b9f9edcd500"
     },
     {
-      "title": "Chinese ginseng compounds ease PAH signs in lab and mouse studies - Pulmonary Hypertension News",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQmpFWHlHbUFleXowd3p1Y0dqY1ctSDZNQ29Eb01USUhVTEtrY2VvNUJ2aDNRUXAwV1dsYk02YUxkcHk0TGVjZTlCaE82SnBwTF9WNUxPdkpaV3A3VDZndlo2eURIYVN5ajhhY0k1WmtyWEd0TVRzcW5hUGFNWEJBZmJBcUprMUdBMENxaC1HTERVWl9VVEg4bG9zR2REZnltMVE?oc=5",
-      "source": "Pulmonary Hypertension News",
-      "category": "ข่าวสุขภาพทั่วไป",
-      "region": "ต่างประเทศ",
-      "topic_page": null,
-      "image": null,
-      "summary": "Chinese ginseng compounds ease PAH signs in lab and mouse studies&nbsp;&nbsp;Pulmonary Hypertension News",
-      "date": "2026-12-18",
-      "id": "8c1c7efe810882204fc9b4b603cee71b"
-    },
-    {
       "title": "The nature of vacations has changed: tourists now prefer to relax at a spa rather than attend concerts or engage in adventure activities - Revista Merca2.0",
       "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxONW5oYjlMdTZuOW0wS1hQVThmVzhzVzE5azM2cFNpQ0NWbEdudTRMeUYtRjU0Wmp3U2JQUVBmSVJJSXI2RXZZS0VfMFlrVTJraU1fc3gyelA0SlExYzVpd2ZvaEgtRENwTktVTzR0WXVOdlROVXdwMGRfdW5uZzRDeml5MC16cFVJVDF3TjBybmt1aGZKRzE5anJfODc5WUJnRUFLVGVDMTlfb0xMUFllSGxlcTlocm56MFJWdmhIQUtGNkhETWs1MXM1REdfb0w2YjJBOTFKV1gyNnNjU0RWTmotZDJSZm82T3BfeTJKZTBLdw?oc=5",
       "source": "Revista Merca2.0",
@@ -277,18 +274,6 @@
       "id": "fd954797b8d25dea406ef34c5b1e610e"
     },
     {
-      "title": "Chinese Medicine Patterns in Ovarian Tumors Vary by Stage and Treatment - Bioengineer.org",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZFdkQ1ZrSXh4Vlp0QVI4YkdvVkFHSUZWOGI5RS12TkF4TEk5TFROQlU3eGk4cXZtQmU1d0J2a0paY2Q3NjZYNDlzcmZENncwUGw2WE9LYjRkZk1iMER4RlJjX0c5ODdIVEdxaF9IUUQxdDhBRzc4V05ERVFRLTVfSkh6Z3lEdUJ2UmNmOFlxLU1hY0Q5dE1Yck9MM0I?oc=5",
-      "source": "Bioengineer.org",
-      "category": "ข่าวสุขภาพทั่วไป",
-      "region": "ต่างประเทศ",
-      "topic_page": null,
-      "image": null,
-      "summary": "Chinese Medicine Patterns in Ovarian Tumors Vary by Stage and Treatment&nbsp;&nbsp;Bioengineer.org",
-      "date": "2026-12-17",
-      "id": "984409bee440031c1ab9dabb454c58bf"
-    },
-    {
       "title": "Aonang Princeville Villa Resort & Spa Earns Third WellHotel® Accreditation, The First in the World Under GHA's Evolved WellHotel® Gold Leaf Program - The Manila Times",
       "link": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxPQU1XMFlPY01wZnlENjNmVVBoVTVNRVZ0MjNwWXg3NktIZ3FreUxqeHVxVkQwblBoMzhiM0tJVmRFSXVCVnRRbzQtNnlJaFBoMk1wVzUxd09EMWd3WGpiQWtRY2xNQVF6UVN5NkdGdWRXQ1NKUHJ5SnlGN1lkamljWkZOY3JsalFLQUdRZFdjbVMxbjh6MmpiMjFSX3hISzVuVmx2TnlNczdCdmptMFR4aE5MRHJUczFkeTU3eGMyaFdfOWhScVdieXQ5TUh6c2sxRVpSMVh5MFAtNVY5YU51VWNfaVh0amRQM1h1NHFOTm9LU2JySU5KM3ItXzNQc0UzNnRWQmNxdXBSSW5UaFpRUEtxbDVFOUlWaWhTVjM0S1NPazVmTnc1anFEdHZBemJTMnppX0h3MTPSAb4CQVVfeXFMTnJ4b0tnVWhwRkx5cVdYMjVBSXJtT1RpV3dSaWM2N25MTXpQOW5jNjA2R2JQb1hDeDdSemRuelBCeGUtRXprRFJJakJwY0hfSHBJOWQ4SjdLcTcxYXdEM1JNMU54SzVFWUQ4eHBhcGpsV1JWYll6dXJDWXZCbHA0U283TEcwa0xWYWtBTlRzUHpvUG9GQTN3X0VZN09SZzgybWZrbG9NQnh2dEMtVFhSQUFnczlVbDNjQVlTcTZOUzFlX3dWLThkek1CRDlFZ25NendBQlEtcHdILTh3bmV1ajdob1k0a05FS2JuN2ZMelRKRzlDRWhqaWpfdGRhWGZfdVJnWDM2WnE4ZHpkVjNyeXBVUEtmc0Rib3c0UVBoOWxqT3V0bjlqQnNuMzNJTEhoei1GQ2owc3Iyc1ltdWZB?oc=5",
       "source": "The Manila Times",
@@ -299,18 +284,6 @@
       "summary": "Aonang Princeville Villa Resort & Spa Earns Third WellHotel® Accreditation, The First in the World Under GHA's Evolved WellHotel® Gold Leaf…",
       "date": "2026-12-17",
       "id": "2ec4de865218d9f88b53c2a17001f712"
-    },
-    {
-      "title": "คณะผู้แทนจากมหาวิทยาลัยการแพทย์และเภสัชศาสตร์ไฮฟอง เข้าร่วมงานฉลองครบรอบ 70 ปีของมหาวิทยาลัยการแพทย์แผนจีนกวางซี - Vietnam.vn",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQU3FvX1pUelpKajlFY01MVUVqbG00WWtlTGRjQ3BuQ1NuVUtfdWlxZ3BxYkVvSHVfUU5KZ3BJVC1jMTRLWktQZ1RqM2ZMdzJ0Qk5NN2t3b20zMnlXLUJEa0ZIdUg4OHJ4aGcteldmWWRWR0JWanUwSWJobENWUWV3S1FzX1BLWFMtYk9vTUdFb0gwUmpKVTlEd2tsM3YzSDFvMzZ3dUZKMWtFSTEwcXZiQlVHMS1ReVo4YVFEWGNhT3VRMWRfSU91SEN0OHZwX3dGRWtCcV9jLTBmQTJrcEE?oc=5",
-      "source": "Vietnam.vn",
-      "category": "แพทย์แผนจีน",
-      "region": "ในประเทศ",
-      "topic_page": null,
-      "image": null,
-      "summary": "คณะผู้แทนจากมหาวิทยาลัยการแพทย์และเภสัชศาสตร์ไฮฟอง เข้าร่วมงานฉลองครบรอบ 70 ปีของมหาวิทยาลัยการแพทย์แผนจีนกวางซี&nbsp;&nbsp;Vietnam.vn",
-      "date": "2026-12-16",
-      "id": "4f8094ceda35fc4036231d4b31d2d8cb"
     },
     {
       "title": "คนไทยแห่เข้าก๊วนรักสุขภาพ 81% ร่วม Wellness Community เปิดช่องแบรนด์ปั้นยอดขาย - posttoday",
@@ -445,6 +418,18 @@
       "id": "e4753e5bd2f0d7b8dbf3462d69f12a9f"
     },
     {
+      "title": "Acupuncture Evidence for Cancer-Related Depression Remains Limited - Bioengineer.org",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNbHh6b05sSC1jMlVTSnE1ZGM1ZVFEN0FxRU95NGtPUl9RcjF1dklEd19tTTVoSE5US3JXUW5NbWJNNEczRW1zbHgyZUNXNGd2Qk5NdFFlMmxlNzhlSTJGbWo5VExCTnJLbWttVDF5ZkgwQWhUNlNLLUQ2dEpsT0NFRDFCSVRFU0hmcnVJZVphSTBrdjg1QUE?oc=5",
+      "source": "Bioengineer.org",
+      "category": "ฝังเข็ม",
+      "region": "ต่างประเทศ",
+      "topic_page": null,
+      "image": null,
+      "summary": "Acupuncture Evidence for Cancer-Related Depression Remains Limited&nbsp;&nbsp;Bioengineer.org",
+      "date": "2026-12-14",
+      "id": "fff67058914c6ac5fd40612cfca09406"
+    },
+    {
       "title": "‘4 บิ๊กโปรเจกต์’ รัฐ-เอกชน ดันภูเก็ต 'เมดิคัล-เวลเนสฮับ' - bangkokbiznews",
       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9zRlhFTW16LWxtNzFmZW81QVdXdWxDb01KQmxhLWd2QVFDRHZLeEI2enJLSUxNLTlBcTIyMFFxNDFaaTktUVFwaVVDWUR4dHpOSVlicXROTXE2VlNSTTBFOVdlZ3dta3JNMG5N?oc=5",
       "source": "bangkokbiznews",
@@ -577,6 +562,18 @@
       "id": "5dd1a60ce9941e6bb5238d4bc1f14cac"
     },
     {
+      "title": "Herbal Supplements Market Size, Share & Forecast, 2034 - Fortune Business Insights",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBhSEtXdVFPXzBjY0tyRzBpR0diNzkxdmU3R1k3N0RJam1HUFMtQl8xN2dETjJQY0xCYjZ2dzhxUEl6SlB3dzJYQjhremJCeUcySVVZSnEzaVhRLWNqb0sxbnVMTXg4Z0ZWQU9GVVJncC1VdTJITVFCVWcyTDE?oc=5",
+      "source": "Fortune Business Insights",
+      "category": "สมุนไพร",
+      "region": "ต่างประเทศ",
+      "topic_page": null,
+      "image": null,
+      "summary": "Herbal Supplements Market Size, Share & Forecast, 2034&nbsp;&nbsp;Fortune Business Insights",
+      "date": "2026-11-30",
+      "id": "274e12e3ce6904745476483f3f0e04ee"
+    },
+    {
       "title": "\"หมอสมิทธิ์\" แนะร่าง กม.กัญชา นิยาม \"เพื่อการแพทย์\" ให้ชัด ห่วงปัญหาสูบช่อดอกกัญชา - Hfocus.org",
       "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1kNWh5Uy0yTHEtLU1uWlBhY0EwSmVnZTdCVkdMc1BaNHlQNE9QYnNNUWRNVmZ2RExsWjlvVmxxbnRBRDlpWlZaYWFnaWVPUjl5cTNhU2wxZw?oc=5",
       "source": "Hfocus.org",
@@ -599,30 +596,6 @@
       "summary": "ยกระดับอัตลักษณ์สมุนไพรไทยบนเวทีพืชสวนโลก 69 สู่หมุดหมายสังคม Wellness ที่น่าท่องเที่ยวของโลก&nbsp;&nbsp;แนวหน้า",
       "date": "2026-11-24",
       "id": "ca9572cde43910486778bf7bb55b7967"
-    },
-    {
-      "title": "Complementary and Alternative Medicine Market Size [2034] - Fortune Business Insights",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOQUx0YWtKdzVlbzBVTTlrUW50bVdzcnpYNHhRMEhXakYyQmQzc05YbWVnUjJEcXUzLWxoYkthOXA1T3A3Q2FqeUJtYXRYWTRJWi1DZHNUT0NZVnhJNDZieEh5TDE4M1lSSXlNQ1NIaXRoamswUmJncGprT2lTS3Zvd0duem1EV2tfZ1BnYVF1TGJKdG10cHdv?oc=5",
-      "source": "Fortune Business Insights",
-      "category": "ข่าวสุขภาพทั่วไป",
-      "region": "ต่างประเทศ",
-      "topic_page": null,
-      "image": null,
-      "summary": "Complementary and Alternative Medicine Market Size [2034]&nbsp;&nbsp;Fortune Business Insights",
-      "date": "2026-11-23",
-      "id": "eac155eba3ba8b90895273c737679d5f"
-    },
-    {
-      "title": "Herbal Supplements Market Size, Share & Forecast, 2034 - Fortune Business Insights",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBhSEtXdVFPXzBjY0tyRzBpR0diNzkxdmU3R1k3N0RJam1HUFMtQl8xN2dETjJQY0xCYjZ2dzhxUEl6SlB3dzJYQjhremJCeUcySVVZSnEzaVhRLWNqb0sxbnVMTXg4Z0ZWQU9GVVJncC1VdTJITVFCVWcyTDE?oc=5",
-      "source": "Fortune Business Insights",
-      "category": "สมุนไพร",
-      "region": "ต่างประเทศ",
-      "topic_page": null,
-      "image": null,
-      "summary": "Herbal Supplements Market Size, Share & Forecast, 2034&nbsp;&nbsp;Fortune Business Insights",
-      "date": "2026-11-23",
-      "id": "274e12e3ce6904745476483f3f0e04ee"
     },
     {
       "title": "จัดระเบียบ \"ร้านกัญชา\" เพิกถอนใบอนุญาต 24 ราย ยึดของกลางกว่า 10.5 ตัน - Hfocus.org",
@@ -695,18 +668,6 @@
       "summary": "ไม่หวงวิชา! หมอแผนจีนผู้ล่วงลับสั่งสลัก 100 ตำรับยาไว้บนป้ายหลุมศพ ฝากไว้ให้คนรุ่นหลัง&nbsp;&nbsp;ผู้จัดการออนไลน์",
       "date": "2026-11-17",
       "id": "90b78095b5278b31d710a5a5cc40d6fd"
-    },
-    {
-      "title": "ปิดฉาก GWS 2026 ดันยุทธศาสตร์เชื่อมโยง \"แพทย์แผนไทย\" มุ่งเป็น Medical & Wellness Hub - Hfocus.org",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1CM3Z6enFLZmlUbHhyYXg2eTZhMzRjU3FTMkR1NGpfNG5JaS15VjdjeGtBX2R2TjBrd0ZVWmRmSU9TYVY2R2ZHbHdiNXJGbU5CVU5sTlJPdw?oc=5",
-      "source": "Hfocus.org",
-      "category": "แพทย์แผนไทย",
-      "region": "ในประเทศ",
-      "topic_page": null,
-      "image": null,
-      "summary": "ปิดฉาก GWS 2026 ดันยุทธศาสตร์เชื่อมโยง \"แพทย์แผนไทย\" มุ่งเป็น Medical & Wellness Hub&nbsp;&nbsp;Hfocus.org",
-      "date": "2026-11-16",
-      "id": "13e87bb16fe6df1d7a59b921c3fea833"
     },
     {
       "title": "UIC research: Treating cancer pain with acupuncture - UIC today",
@@ -817,14 +778,14 @@
       "id": "ac8b3435d1adcc40df3c0dc45b721ce7"
     },
     {
-      "title": "ข่าวดี! รับสมัครหญิงไทย ไปทำงานนวดแผนไทยในมาเลเซีย 10 อัตรา สมัครฟรีถึง 22 พ.ย.69 นี้ - Matichon Online",
+      "title": "ข่าวดี! รับสมัครหญิงไทย ไปทำงานนวดแผนไทยในมาเลเซีย 10 อัตรา สมัครฟรีถึง 22 พ.ย.69 นี้ - มติชนออนไลน์",
       "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1wdWg0eXl6NWpjRGhfc29hdjU4WDQ1SHZNbms4WDhuSlYyUnpHOEN4aktqNjJEeFJ2d1RMTEI0TF9QMGJEWDgtWC1LR3FzSW9ndHNfQ2tkUUdPZXVfVkl1M0o1emw3S1JIbFE?oc=5",
-      "source": "Matichon Online",
+      "source": "มติชนออนไลน์",
       "category": "นวดไทย",
       "region": "ในประเทศ",
       "topic_page": null,
       "image": null,
-      "summary": "ข่าวดี! รับสมัครหญิงไทย ไปทำงานนวดแผนไทยในมาเลเซีย 10 อัตรา สมัครฟรีถึง 22 พ.ย.69 นี้&nbsp;&nbsp;Matichon Online",
+      "summary": "ข่าวดี! รับสมัครหญิงไทย ไปทำงานนวดแผนไทยในมาเลเซีย 10 อัตรา สมัครฟรีถึง 22 พ.ย.69 นี้&nbsp;&nbsp;มติชนออนไลน์",
       "date": "2026-11-05",
       "id": "f928e3c8d9d02f0aaf09381e7c8a367b"
     },
@@ -839,6 +800,18 @@
       "summary": "Research progress on the role and mechanism of traditional Chinese medicine and its active ingredients in tumor immune…",
       "date": "2026-11-05",
       "id": "92ff504b5895d7ec63a4e7c132d3cadc"
+    },
+    {
+      "title": "กรมแพทย์แผนไทยฯ คุมเข้มร้านกัญชา 12,279 แห่ง พักใช้-เพิกถอนใบอนุญาต ฝ่าฝืนซ้ำเจอโทษหนัก - Hfocus.org",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE8ya00tQXBDRlgzSXVtRjBtRXBkdXh3R05qRXNRNGp2VnpCQW9OSFB5MThQeFB4dkZBTXlKYXBXVy1UYTVtd3lSMmRQdFVqQjRDNW56VHRnRQ?oc=5",
+      "source": "Hfocus.org",
+      "category": "แพทย์แผนไทย",
+      "region": "ในประเทศ",
+      "topic_page": null,
+      "image": null,
+      "summary": "กรมแพทย์แผนไทยฯ คุมเข้มร้านกัญชา 12,279 แห่ง พักใช้-เพิกถอนใบอนุญาต ฝ่าฝืนซ้ำเจอโทษหนัก&nbsp;&nbsp;Hfocus.org",
+      "date": "2026-11-04",
+      "id": "2704e7d98ef89e5eb0ae9b2f362b567a"
     },
     {
       "title": "กรมการจัดหางาน รับสมัครหญิงไทย ไปมาเลย์ ทำงานนวดแผนไทย รับ 2.4 หมื่นบาท/เดือน - thansettakij",
@@ -1009,30 +982,6 @@
       "id": "2992e63cba9211839efe3cfab68a7ca3"
     },
     {
-      "title": "Herbal Medicinal Products Market Size, Share, Trends 2036 - Future Market Insights",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZmdIRUtxYU9INGRlMkh5Z3Y2Ym5PcjZxZUxsLVV6R3NtXzZiaVMzQlVQa1J1SHhIM1lJX1FCWENmWXJkM1luX3dLYWIzZGhBOXo2NW5DMVBMS0swYUU4MGhvMmRRdElfT2lWZ3Q1eVVaaHpDVl8wNUQyTHh5TVRhMTlvZw?oc=5",
-      "source": "Future Market Insights",
-      "category": "สมุนไพร",
-      "region": "ต่างประเทศ",
-      "topic_page": null,
-      "image": null,
-      "summary": "Herbal Medicinal Products Market Size, Share, Trends 2036&nbsp;&nbsp;Future Market Insights",
-      "date": "2026-10-13",
-      "id": "602e1257cb02c67bd952bcad37df3749"
-    },
-    {
-      "title": "DOT looks to local healthcare, traditional medicine to boost PH tourism - Manila Bulletin",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQLXBjVjdHbWJEMGdSMTZhQjNGRENjNTRSb2NlNl9SMllmbTIyNlBwSXdwU1I5NGw1dXY0bmR3TUYzLWEyVFE3Q19KNGZ2MzJmeVh6UFZKWlFBaENfMzZzektxa3pLZlgwOEZqLXFIdjBxLWZ4dDF0WXFoY0NQQndHa3FMRnRhMjdiSFFTOFZJdEVQdm54ZlNoX2J4eWd0YTRx?oc=5",
-      "source": "Manila Bulletin",
-      "category": "ข่าวสุขภาพทั่วไป",
-      "region": "ต่างประเทศ",
-      "topic_page": null,
-      "image": null,
-      "summary": "DOT looks to local healthcare, traditional medicine to boost PH tourism&nbsp;&nbsp;Manila Bulletin",
-      "date": "2026-10-13",
-      "id": "79c96f213462386d90b2be457d2b5532"
-    },
-    {
       "title": "สธ. เพิ่ม “แพทย์แผนจีน” ในคำนิยามนักวิทยาศาสตร์ เปิดทางพิจารณาค่าตอบแทนตามข้อบังคับฉบับใหม่ - Hfocus.org",
       "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA1d2hObURLR25UeFVXV3BfSE5qTkY2aVBWdlhwdmZtZmRuMXZfR19xSENKOWN0dmJjZlJVcnlnSnpIQk5BM3F3Z2gxMU1DcHVRT3J6V3dRaw?oc=5",
       "source": "Hfocus.org",
@@ -1069,18 +1018,6 @@
       "id": "815393f543fc0abb44b1b931626c5e5e"
     },
     {
-      "title": "เครือข่ายแพทย์ฯ ต้านภัยยาเสพติด ชวนลงชื่อหนุนร่าง พ.ร.บ.กัญชา กัญชง ฉบับ “ทวี สอดส่อง” - Hfocus.org",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBVUmhpcWh3UGEzdy1acEtreWlFQ2t0Y1NEVkx3ajdGM0g0QmJCU2hTTVZiYkgtT0pyNzJnNFdtekFjN1pqVzNxNnRIOV83Z1BqRFkyLTlWOA?oc=5",
-      "source": "Hfocus.org",
-      "category": "กัญชา / กัญชง",
-      "region": "ในประเทศ",
-      "topic_page": null,
-      "image": null,
-      "summary": "เครือข่ายแพทย์ฯ ต้านภัยยาเสพติด ชวนลงชื่อหนุนร่าง พ.ร.บ.กัญชา กัญชง ฉบับ “ทวี สอดส่อง”&nbsp;&nbsp;Hfocus.org",
-      "date": "2026-10-08",
-      "id": "6b53c74678b6e1d9f737c0a65daf05dc"
-    },
-    {
       "title": "Meet the Winners of the 2026 World Spa Awards - American Spa",
       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQ3hUaTJ5djJFeThHX2kxY2VoYVFKTklza3Z0Znl2VDAyREktNXBRcjFSZFBOLXBIeVR3VmdTRXdHclgzeUFMdHFielE0UWN6U01VSVBrVGFjMUlFQ3Y4ckEzT3lCTER3V0Z4amlpZkFRTkREenhaWDJxbVlMSjkwSDdpaGg?oc=5",
       "source": "American Spa",
@@ -1091,18 +1028,6 @@
       "summary": "Meet the Winners of the 2026 World Spa Awards&nbsp;&nbsp;American Spa",
       "date": "2026-10-08",
       "id": "10cc4adb042cc6e2d75792001e1d310e"
-    },
-    {
-      "title": "Inside MSK’s Herbal Dispensary: Safe Herbal Medicine for Cancer Treatment Side Effects - Memorial Sloan Kettering Cancer Center",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNVJ4RGpPRzZNVlV0amlyVzk0NV9fY1J2SXJZbGc1T3dzYjQwY003TGFWazFTclBoWWhvcVRvYldMaDV6MUZQZnRqSE1KclFPQkwwNzd3Z1dmdVF2YnAxUjZJcjY2U0h6aU1wN2FXX0xxZks2SkV5bWFYUW4xOW82LTkxLVk5bzJOaVRmcVZ6NXBpXzRiazk1cTY4OGhwX0tXNGg2SFdKUUhkTXVSLXl6Uw?oc=5",
-      "source": "Memorial Sloan Kettering Cancer Center",
-      "category": "สมุนไพร",
-      "region": "ต่างประเทศ",
-      "topic_page": null,
-      "image": null,
-      "summary": "Inside MSK’s Herbal Dispensary: Safe Herbal Medicine for Cancer Treatment Side Effects&nbsp;&nbsp;Memorial Sloan Kettering Cancer Center",
-      "date": "2026-10-05",
-      "id": "8a58177f79b474eacd74517e8c6e46f8"
     },
     {
       "title": "2nd Al Shifaa Summit for Integrative Medicine to take place in Abu Dhabi - مكتب أبوظبي الإعلامي",
@@ -1333,6 +1258,18 @@
       "id": "a785fd7b4b0c0058151d76d9b7a56209"
     },
     {
+      "title": "Journal of Integrative Medicine expands global reach through EurekAlert! - EurekAlert!",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5XMGxQOUlGbXlFRmJxaVNKWkd5b1gzQ1JOd3hySkJkQXNuSTE5YTdoWlBJeE9MYjhNX0ttYXJyWXBzbVlaZlhsaTNaSGhuWkZlbzAtOGFqakRCR1Bv?oc=5",
+      "source": "EurekAlert!",
+      "category": "เทคโนโลยีการแพทย์",
+      "region": "ต่างประเทศ",
+      "topic_page": null,
+      "image": null,
+      "summary": "Journal of Integrative Medicine expands global reach through EurekAlert!&nbsp;&nbsp;EurekAlert!",
+      "date": "2026-09-01",
+      "id": "124383204e034cb8de85cbba8cab48c1"
+    },
+    {
       "title": "Unite Us Names Greg Fitzgerald Chief Technology Officer to Accelerate Progress Toward Integrated Health and Community Care - Business Wire",
       "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQb01JdHA1NXItTy1WSmpjbXVQVVotODVHYmJpQ0IyeldsX3Zyc2dDbVlfbTdvcjd2cl9aV2paaExoSmRZaEg2TEIzMERWUGtBRzJDY19QbWwxMV9QLVhjMzFGNFpfVnZGS29ueHIycG5Dek1DWjNQVWo3SEdzN2lhSzZhVFVHejVEZFZYcnlYT0kzanJjdUpPYVBRZDJaYmIzQ0RaOVgxMFhlZmRROWt2bjRhZ0J3RDJjX0RLZU5VZnFCaHBWNkJOUnZFWm5HNVl1ZXFqZExiZWVUWFVjT1ZMZ1pIek9tVG4wd0JTd1NsZWFFbVAxdGJuR1hvVTRWOGRWbUdNc3pOTG91OGc?oc=5",
       "source": "Business Wire",
@@ -1537,30 +1474,6 @@
       "id": "c25147c16d49763fc600d0b510d8ea84"
     },
     {
-      "title": "Complementary and Alternative Medicine Market Size to Exceed $1,434.54 Billion By 2035 - SNS Insider",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQU1ZIOU9waEk0QmdVMGRmS2RXVmNvOHhqNVJUMmgxVWhvQjNPT3dEeDM2TEk3NkhzQnBtRlZhc2NiajREdTFUZEJSQ0U1bmtrX0djbmd1MFNyZmdBckNDODlLY09xaW9mOHJxVk4zZDE0OC1KNGhubGM3MjJMNzhrNUFqa0RSM1BldldGblBaWWRKaDE1VTBSVQ?oc=5",
-      "source": "SNS Insider",
-      "category": "ข่าวสุขภาพทั่วไป",
-      "region": "ต่างประเทศ",
-      "topic_page": null,
-      "image": null,
-      "summary": "Complementary and Alternative Medicine Market Size to Exceed $1,434.54 Billion By 2035&nbsp;&nbsp;SNS Insider",
-      "date": "2026-07-28",
-      "id": "804804082c82d6407c7f96e9b9eb81c3"
-    },
-    {
-      "title": "Thailand Set to Host Global Wellness Summit 2026 in Phuket - Bangkok Post",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPb2FKVWJJdllrRE11Q3RPLTEweV9GN0FaT0Q1UXo2RHdaUmpLckc0M2V3dDNBQ2M5cEdEV3l6Q29Lb2h5T1JhSU90QzdhX2JHWF9ZbUFMYlN4SHZiOVpYSU9tbDcwTUNEZHcyeUhrRFkxZDcycEtNSVpfbUFSU0U0T2tka2RwVEZiV1AtMmM0YVRaTTZtWEFDcGYwU3hqTXljdTF0c3YzT0Uydw?oc=5",
-      "source": "Bangkok Post",
-      "category": "เวลเนส",
-      "region": "ต่างประเทศ",
-      "topic_page": null,
-      "image": null,
-      "summary": "Thailand Set to Host Global Wellness Summit 2026 in Phuket&nbsp;&nbsp;Bangkok Post",
-      "date": "2026-07-24",
-      "id": "77b7e4a903865cd25942de9efe97321e"
-    },
-    {
       "title": "DITP เผยสินค้ากลุ่มสมุนไพรไทย มีโอกาสขายออสเตรีย รับเทรนด์ดูแลสุขภาพ - กรมส่งเสริมการค้าระหว่างประเทศ (DITP)",
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9TN25NM3h4TGI2TklrM09QMXpTTUQzempKakFFTEpnWmQ3WWZxdm1nSE11WW13Ukk5LUxDOU1rLXluU3p5dnFSNGxkWmh1R0wxYWZQTXZNcGpEN09NYW52b0dmVFZuY0JHTDQ4Yw?oc=5",
       "source": "กรมส่งเสริมการค้าระหว่างประเทศ (DITP)",
@@ -1571,6 +1484,18 @@
       "summary": "DITP เผยสินค้ากลุ่มสมุนไพรไทย มีโอกาสขายออสเตรีย รับเทรนด์ดูแลสุขภาพ&nbsp;&nbsp;กรมส่งเสริมการค้าระหว่างประเทศ (DITP)",
       "date": "2026-07-21",
       "id": "ef9935cb5709b474e6a51d8863802a25"
+    },
+    {
+      "title": "Mechanistic basis and translational potential of traditional chinese m | HMER - Dove Medical Press",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQRm9ubVhMbjNLRjdUNHBIb1lrdzZnSDEwc0hpeXJYSm5aRnBIWGJXNEc5VHRMN21oQ05laEZ6NE9vVGhHbVpGWVJvNzRXeGR2Q21seVE4aEkyeVNhNElVQlVHZ1ZlalE1SGpyRDBpYURBUUhOd192aTUzc0d4OTlZSGprMjVSLWVWTWNiSmhDQ1VqcGREVjZXSmVnQ1N2RndoVnRFalBzTjlFTnRub1poaWYwcFMxUTlVVlgtcnJOQlJ2U2EzZm5maElvNk4?oc=5",
+      "source": "Dove Medical Press",
+      "category": "ข่าวสุขภาพทั่วไป",
+      "region": "ต่างประเทศ",
+      "topic_page": null,
+      "image": null,
+      "summary": "Mechanistic basis and translational potential of traditional chinese m | HMER&nbsp;&nbsp;Dove Medical Press",
+      "date": "2026-07-17",
+      "id": "a13340a6df1fa6977b5ef62ce8a1a32d"
     },
     {
       "title": "เปิดไทม์ไลน์กฎหมายคุมเข้ม “กัญชาทางการแพทย์” ก่อนกรมแพทย์แผนไทยฯ ชงร่างฯ พ.ร.บ. ควบคุมกัญชา พ.ศ. .... เสนอรัฐบาล 24 ก.ค. นี้ - สำนัก สารนิเทศ",
@@ -1607,6 +1532,18 @@
       "summary": "Dietary Therapy โภชนบำบัดยุคใหม่ในจีน&nbsp;&nbsp;กรมส่งเสริมการค้าระหว่างประเทศ (DITP)",
       "date": "2026-07-07",
       "id": "b28edd8d1ed043943b42b76778eadab9"
+    },
+    {
+      "title": "พัฒนา ย้ำกัญชาทางการแพทย์เท่านั้น ดัน พ.ร.บ.กัญชา กัญชง คุมเข้มตั้งแต่การปลูก เตือนลอบขนออกนอกประเทศเสี่ยงคุก - thestandard.co",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5ONFpMUGh2OURIdkQ2dXJacVJTZmI3OUZUUDNURG13OUUxX2N6dlhEVk9ZMGtxbERWSzhkR01KZkZsdXRJOEg5WVYwY1BCek03NEtESGozc1ExZFA3R05TeDBFS2doVHFWWWthWFY1aw?oc=5",
+      "source": "thestandard.co",
+      "category": "กัญชา / กัญชง",
+      "region": "ในประเทศ",
+      "topic_page": null,
+      "image": null,
+      "summary": "พัฒนา ย้ำกัญชาทางการแพทย์เท่านั้น ดัน พ.ร.บ.กัญชา กัญชง คุมเข้มตั้งแต่การปลูก เตือนลอบขนออกนอกประเทศเสี่ยงคุก&nbsp;&nbsp;thestandard.co",
+      "date": "2026-07-07",
+      "id": "1440db3480346ba1d4aa8f6db2cecdd6"
     },
     {
       "title": "รมว.สธ. ลุยกัญชาการแพทย์ เตรียมคลอด พ.ร.บ.กัญชา คุมตั้งแต่ปลูก รับมีเล็ดลอดร้านเถื่อน - มติชนออนไลน์",
@@ -1741,6 +1678,18 @@
       "id": "57c7deaee4dfe3758f1d8cd42076cd0c"
     },
     {
+      "title": "EASL 2026: ‘Natural’ Wellness Supplements Linked to Liver Injury - EMJ",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcVBuTXhJY0hXNFRxeDNMM2kxeU5FUnJ3cGVPUWpuNGRGNFFVWElQaVFuUXNrMkxuYkZJWEc3R2JSVzE4Mm8xcjI4aEY4SmRWVUZpUlA4d0Rtd3hqakFQZDlMT096OWZXWWtIMnUteEhsSXVJREdfQy1nS3l5Qnk1UjBlTmtvNjJjeExJWUJ1bUNPWkgwLVJLWDVIR3VNQkw4ZHE3MVZHVjA?oc=5",
+      "source": "EMJ",
+      "category": "เวลเนส",
+      "region": "ต่างประเทศ",
+      "topic_page": null,
+      "image": null,
+      "summary": "EASL 2026: ‘Natural’ Wellness Supplements Linked to Liver Injury&nbsp;&nbsp;EMJ",
+      "date": "2026-05-28",
+      "id": "5ec81e6896c13df64a8c74d2f3815b31"
+    },
+    {
       "title": "Determinants of medical crowdfunding information sharing attitudes through integrated source credibility and technology acceptance models - Nature",
       "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBvbDc3MXRhLUxwQ0FjcC1idVFRakJKaHQyMGI4aHJ1dmRZT21xa1JxSHYySldHWXNWbVJ4RDEzT1d2dnRMT2JGUGhFUS1rUFRGQTN6WEFRcXZSSVlYdmZ3?oc=5",
       "source": "Nature",
@@ -1763,6 +1712,18 @@
       "summary": "กรมแพทย์แผนไทยฯจับมือ กทม. - ตำรวจนครบาล ลงพื้นที่ถนนข้าวสาร สื่อสาร มาตรฐานกัญชาทางการแพทย์ เน้นกำกับดูแลตามกฎกระทรวงใหม่ ปี…",
       "date": "2026-05-22",
       "id": "c00151c032f864489736228b50c1e720"
+    },
+    {
+      "title": "Alternative Healthcare Services in Australia Industry Analysis, 2026 - IBISWorld Reports",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPQThKUTVBdHMwd29VblhvaVNpYVRFcmlqVlhGZnVTSzRqMUlZdzJnT01uSllTSHJlbTNfSWNxSF94dWRGX0FkVGpGOUFMS2ZhOG9MeFpKVWRBMHVyaVZkcDZkTi14VTVndVVpUklnbXBwR2NLLXdVS29QSE5rTEdkTDhqdXVsR0dqRnc?oc=5",
+      "source": "IBISWorld Reports",
+      "category": "ข่าวสุขภาพทั่วไป",
+      "region": "ต่างประเทศ",
+      "topic_page": null,
+      "image": null,
+      "summary": "Alternative Healthcare Services in Australia Industry Analysis, 2026&nbsp;&nbsp;IBISWorld Reports",
+      "date": "2026-05-20",
+      "id": "d7a1c7d332b077ceb60fbd00421d9012"
     },
     {
       "title": "Wellness tourism hits $894B, with more growth ahead - PhocusWire",
@@ -1837,14 +1798,14 @@
       "id": "fe251b1ba6f78c9c09d7ae07f727f4db"
     },
     {
-      "title": "มหาวิทยาลัยการแพทย์แผนจีนกานซู่ - CRI.cn",
+      "title": "มหาวิทยาลัยการแพทย์แผนจีนกานซู่ - 国际在线",
       "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4xMHYzSUk4RXZmVlJkZ2RyLWprRzh6dWw3OVJCLVNscFlNTUFOSURkZmlXdUlsZVpGSGRmUlFFTGlMcC1Mb29IdENfZmdhd04yNGNBWDBrS0lHbUVVQ0t4Qw?oc=5",
-      "source": "CRI.cn",
+      "source": "国际在线",
       "category": "แพทย์แผนจีน",
       "region": "ในประเทศ",
       "topic_page": null,
       "image": null,
-      "summary": "มหาวิทยาลัยการแพทย์แผนจีนกานซู่&nbsp;&nbsp;CRI.cn",
+      "summary": "มหาวิทยาลัยการแพทย์แผนจีนกานซู่&nbsp;&nbsp;国际在线",
       "date": "2026-05-08",
       "id": "96aad9e322d9925efd61a79955451a18"
     },
@@ -1885,6 +1846,42 @@
       "id": "9fa3b54eb9b766b35cbbc3617bfefa95"
     },
     {
+      "title": "Public perceptions and engagement with Traditional Chinese Medicine on Japanese social media (2010–2025): a text mining approach - Frontiers",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTzdHTVl6b2tEeFRYVldHUTA5c2FyMlVhVWxvclNteUtUNDJHN3Bkd3UwZEFRaWhZcVRjckMyc3cyaUw2aldKUVR4SmNXTjJkRmRlRi1oMWhYNHlQY3FvcDNxajk1SjR6Y2hxQ2lkYWZ1SEUxMWVWVmpaVkJlaVFiM1dQN2tBMXZrTURGNlBtbFJNTERrZlE?oc=5",
+      "source": "Frontiers",
+      "category": "แพทย์แผนจีน",
+      "region": "ต่างประเทศ",
+      "topic_page": null,
+      "image": null,
+      "summary": "Public perceptions and engagement with Traditional Chinese Medicine on Japanese social media (2010–2025): a text mining…",
+      "date": "2026-04-27",
+      "id": "236d75ed70b1ed7b1771809283aa152f"
+    },
+    {
+      "title": "กรมการแพทย์แผนไทยฯ ลุยปักหมุด GIS คุมเข้มร้านกัญชา ยกระดับเน้นใช้เพื่อทางการแพทย์เท่านั้น - สำนัก สารนิเทศ",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5vbGMzTW0zeVJxVGRKdi1zVTFMRzdZM3hSczFWZ3FYSm9HWEttTFUtTHZ1cUFqb3d3bXlhYjVJVDBVNUN0b0NBZmQ3Ymh6cnl4TFhHTEpfRmtadw?oc=5",
+      "source": "สำนัก สารนิเทศ",
+      "category": "แพทย์แผนไทย",
+      "region": "ในประเทศ",
+      "topic_page": null,
+      "image": null,
+      "summary": "กรมการแพทย์แผนไทยฯ ลุยปักหมุด GIS คุมเข้มร้านกัญชา ยกระดับเน้นใช้เพื่อทางการแพทย์เท่านั้น&nbsp;&nbsp;สำนัก สารนิเทศ",
+      "date": "2026-04-22",
+      "id": "0ec67de64b2ecf09930fb0224b38385e"
+    },
+    {
+      "title": "Herbal Medicine Market Size to Reach $433.7 Billion by 2033 at 8.8% CAGR, Reports Allied Market Research - PR Newswire",
+      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQczNmZ2t2SWdQQ0ExQW1QZTJUTDRYSU1vYTM2ZHdhS3ZPMzZDQXVGT3BmU1NpZFdrbkxkdHVhRXR1LTBvSTBtNVpHN3JYYjdiUGh5ZmtkOW5QanJ1a0YwY2MtdlFHMm0zZHhiUTd4cGVIZXR2UTVpQXhQRlk5T2F0Qm1nNVJSWEdNZDVNdWJTc2RSTnNpZzdzdzR3UzJ6UDA2Mi1Pa0hxQjU2OTNPVFItdFY1ZlBjcFdONG5GbW0zanJUUVo3VDVvOFVRUUJLU19xMWpfUEVjT2RwaWpPSjBxVEdvUzQ2TU1TSkFkdUln?oc=5",
+      "source": "PR Newswire",
+      "category": "สมุนไพร",
+      "region": "ต่างประเทศ",
+      "topic_page": null,
+      "image": null,
+      "summary": "Herbal Medicine Market Size to Reach $433.7 Billion by 2033 at 8.8% CAGR, Reports Allied Market Research&nbsp;&nbsp;PR Newswire",
+      "date": "2026-04-16",
+      "id": "090ec80ce5724bcd39c880ce35bac5d9"
+    },
+    {
       "title": "Artificial Intelligence in Traditional Chinese Medicine: Unraveling Herbal Medicine’s Mechanisms - Science Partner Journals",
       "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBSVUVoamg0VmdRSm1Ob1JGMnRsREJ6aUNJazg1YjRPckVGbFJIUGFZSXI4N0NIWWRTZ0lKcGFJdElmVzNQSVRFWmdxR2YwNERrMk5JdThKVFo1OVdRVFdF?oc=5",
       "source": "Science Partner Journals",
@@ -1897,16 +1894,16 @@
       "id": "1fa2fad6efbca940443654f059f1b30f"
     },
     {
-      "title": "Electroacupuncture shows promise in breast cancer survivors, UC Irvine-led study finds - UC Irvine News",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPQzlJY25RdkhDNFdFZWtsTnQ2TkhISllVbndRNnRzRVpFS2hGb3N4X2hULXdnb0RtamVsZzNDMTdyclY2TFJqTHhEVnc5RXphdG1qTTlXX3RRdmFua1VrMFI1X19ESURSd0YyTE9qa3hlTWFjejloRW1KemFjUW9zS2pxX29xdGNvWDlzOGVSa2NRSjVRZFRSNWgtTFdYb0lDMVNKMElGTG42bjc2Vk9aNW9qa24xM3F3eEE?oc=5",
-      "source": "UC Irvine News",
-      "category": "ฝังเข็ม",
+      "title": "The impact of herbal medicine development on the population health in China - Nature",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4tUVhOOUtMZXpzWjlrOGJFQ3JiNTJacmVxRVB5ekNWZnU0NFpRUGNyS1RfZ1hmMVF3TXRBZHlUYzlYT0lwZ1ZEWUdlQ1RYSWh4U3dJcUI2d2lINzRVOE4w?oc=5",
+      "source": "Nature",
+      "category": "สมุนไพร",
       "region": "ต่างประเทศ",
       "topic_page": null,
       "image": null,
-      "summary": "Electroacupuncture shows promise in breast cancer survivors, UC Irvine-led study finds&nbsp;&nbsp;UC Irvine News",
-      "date": "2026-04-03",
-      "id": "d9a446ae90d5ad1e26ad37a80184fae0"
+      "summary": "The impact of herbal medicine development on the population health in China&nbsp;&nbsp;Nature",
+      "date": "2026-03-25",
+      "id": "d4233c483a487f2cc0ea7d24907cd766"
     }
   ]
 }
