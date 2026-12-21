@@ -1,4 +1,4 @@
-const CACHE_NAME = "sasuk-news-shell-v2";
+const CACHE_NAME = "sasuk-news-shell-v3";
 const SHELL_FILES = [
   "./manifest.webmanifest",
   "./icons/icon-192.png",

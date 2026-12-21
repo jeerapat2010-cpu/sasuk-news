@@ -23,7 +23,7 @@
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icons/icon-192.png">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
-<meta name="theme-color" content="#345516">
+<meta name="theme-color" content="#5f7a3f">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="สาสุข TTM">
@@ -510,6 +510,97 @@
     color: var(--text-muted);
   }
 </style>
+<style id="matcha-milk-theme">
+/* ===== v2.0 ธีมมัทฉะนมอุ่น — กรอบ การ์ด ปุ่ม นูนมีมิติ (ขอบล่างหนา เงานุ่ม แสงวาว ชี้ลอย กดยุบ) ===== */
+:root{
+  --ink-900:#33402a; --ink-700:#4a5a3a;
+  --green-50:#f1f4e4; --green-100:#e2ebcd; --green-200:#c9dba8; --green-300:#a9bf86;
+  --green-500:#7f9a5b; --green-600:#6b8649; --green-700:#5f7a3f; --green-800:#4b6330;
+  --milk:#fbf7ef; --cream:#f3ead7; --latte:#c9a57e; --line:#e6dcc4;
+  --bg-page:#f6f0e2; --surface:#fffdf8;
+  --text-primary:#33402a; --text-secondary:#5d6650; --text-muted:#8f917c; --border:#e6dcc4;
+  --leafG:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='44' height='44' viewBox='0 0 44 44'%3E%3Cg fill='%237f9a5b' fill-opacity='.10'%3E%3Cpath d='M8 30c0-9 7-15 15-15-1 9-7 15-15 15z'/%3E%3Cpath d='M30 12c0-5 4-8 9-8-1 5-4 8-9 8z'/%3E%3Ccircle cx='34' cy='34' r='2'/%3E%3Ccircle cx='6' cy='8' r='1.4'/%3E%3C/g%3E%3C/svg%3E");
+  --leafW:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='44' height='44' viewBox='0 0 44 44'%3E%3Cg fill='%23ffffff' fill-opacity='.16'%3E%3Cpath d='M8 30c0-9 7-15 15-15-1 9-7 15-15 15z'/%3E%3Cpath d='M30 12c0-5 4-8 9-8-1 5-4 8-9 8z'/%3E%3Ccircle cx='34' cy='34' r='2'/%3E%3Ccircle cx='6' cy='8' r='1.4'/%3E%3C/g%3E%3C/svg%3E");
+  --sh-card:0 1px 0 #fff inset,0 -3px 0 rgba(200,180,140,.20) inset,0 8px 20px rgba(110,90,50,.13),0 2px 4px rgba(110,90,50,.08);
+}
+body{background:radial-gradient(900px 420px at 100% 0%,rgba(201,219,168,.35),transparent 70%),radial-gradient(800px 380px at 0% 100%,rgba(232,213,180,.45),transparent 70%),var(--leafG) 0 0/56px 56px,var(--bg-page);background-attachment:fixed}
+
+/* แถบเครดิตบน */
+.topbar{background:linear-gradient(180deg,#56703a 0%,#435a2c 100%);box-shadow:0 2px 0 #3a4e25,0 4px 10px rgba(60,78,37,.25);position:relative;z-index:6}
+.ver-badge{display:inline-flex;align-items:center;gap:5px;padding:2px 10px;border-radius:999px;font-weight:600;color:#3f4f2a;
+  background:linear-gradient(180deg,#fffdf6,#e9efd6);border-bottom:2px solid #b9c99a;box-shadow:0 2px 5px rgba(0,0,0,.2),inset 0 1px 0 #fff}
+
+/* หัวเว็บ มัทฉะลาเต้ */
+header{background:radial-gradient(900px 300px at 15% -20%,rgba(255,255,255,.30),transparent 60%),var(--leafW) 0 0/48px 48px,linear-gradient(135deg,#5f7a3f 0%,#7f9a5b 45%,#a9bf86 100%);
+  border-radius:0 0 30px 30px;box-shadow:inset 0 1px 0 rgba(255,255,255,.35),inset 0 -5px 0 rgba(0,0,0,.08),0 12px 28px rgba(95,122,63,.30);text-shadow:0 1px 2px rgba(40,55,25,.35)}
+.eyebrow{background:linear-gradient(180deg,rgba(255,255,255,.35),rgba(255,255,255,.15));border:1px solid rgba(255,255,255,.35);border-bottom:2px solid rgba(60,80,40,.25);box-shadow:0 3px 8px rgba(40,55,25,.18)}
+.stat{min-width:112px;padding:10px 16px 8px;border-radius:18px;background:linear-gradient(180deg,rgba(255,253,246,.96),rgba(241,240,218,.92));color:#3f4f2a;text-shadow:none;
+  border:1px solid rgba(255,255,255,.8);border-bottom:4px solid #c8b58a;box-shadow:0 8px 18px rgba(40,55,25,.25),inset 0 1px 0 #fff;transition:transform .16s,box-shadow .16s}
+.stat:hover{transform:translateY(-3px);box-shadow:0 12px 24px rgba(40,55,25,.30),0 0 0 3px rgba(255,255,255,.4),inset 0 1px 0 #fff}
+.stat .num{color:#5f7a3f;text-shadow:0 1px 0 #fff,0 2px 3px rgba(0,0,0,.08)}
+.stat .label{opacity:1;color:#6b7458;font-weight:500}
+.stats{gap:1rem}
+#updated-at{background:linear-gradient(180deg,rgba(255,255,255,.30),rgba(255,255,255,.12));border:1px solid rgba(255,255,255,.35);border-bottom:2px solid rgba(60,80,40,.25);box-shadow:0 4px 10px rgba(40,55,25,.18)}
+
+/* ปุ่มนูนทั่วไป: แสงวาววิ่งตอนชี้ */
+.install-btn,.chip,.ios-close{position:relative;overflow:hidden;isolation:isolate}
+.install-btn::after,.chip::after,.ios-close::after{content:'';position:absolute;top:-20%;bottom:-20%;left:-60%;width:40%;z-index:-1;pointer-events:none;
+  background:linear-gradient(100deg,transparent,rgba(255,255,255,.6),transparent);transform:skewX(-18deg);transition:left .55s ease}
+.install-btn:hover::after,.chip:hover::after,.ios-close:hover::after{left:125%}
+.install-btn{background:radial-gradient(120% 70% at 30% 0%,rgba(255,255,255,.95) 0 35%,transparent 36%),linear-gradient(135deg,#fffdf6 0%,#f1f0da 45%,#dbe8c2 100%);color:#3f4f2a;text-shadow:none;
+  border:1px solid #e2d5b8;border-bottom:4px solid #b9a77c;box-shadow:0 6px 14px rgba(40,55,25,.28),inset 0 1px 0 #fff;transition:transform .14s,box-shadow .14s}
+.install-btn:hover{transform:translateY(-2px);box-shadow:0 10px 20px rgba(40,55,25,.32),0 0 0 3px rgba(255,255,255,.45),inset 0 1px 0 #fff}
+.install-btn:active{transform:translateY(2px) scale(.98);border-bottom-width:1px;box-shadow:inset 0 2px 5px rgba(110,90,50,.25)}
+.install-btn svg{stroke:#5f7a3f}
+
+/* แผงค้นหา */
+.controls{background:linear-gradient(180deg,var(--bg-page) 70%,rgba(246,240,226,0))}
+.controls-card{background:linear-gradient(180deg,#fffefb 0%,#fbf6ea 100%);border:1px solid #e6dcc4;border-bottom:4px solid #d9cba8;border-radius:22px;box-shadow:var(--sh-card)}
+#search{background:#fbf8f0;border:1px solid #e2d5b8;box-shadow:inset 0 2px 5px rgba(110,90,50,.12)}
+#search:focus{border-color:#7f9a5b;background:#fff;box-shadow:inset 0 2px 4px rgba(110,90,50,.08),0 0 0 3px rgba(169,191,134,.45)}
+.chip-row{padding:4px 2px 8px}
+.chip{background:radial-gradient(120% 70% at 30% 0%,rgba(255,255,255,.95) 0 35%,transparent 36%),linear-gradient(180deg,#fffdf6 0%,#f3ead7 100%);color:#4a5a3a;
+  border:1px solid #e2d5b8;border-bottom:3px solid #cdb990;box-shadow:0 3px 8px rgba(110,90,50,.14),inset 0 1px 0 #fff;transition:transform .14s,box-shadow .14s,filter .14s}
+.chip:hover{transform:translateY(-2px);border-color:#c9dba8;box-shadow:0 7px 14px rgba(110,90,50,.2),0 0 0 3px rgba(169,191,134,.35),inset 0 1px 0 #fff}
+.chip:active{transform:translateY(1px) scale(.97);border-bottom-width:1px;box-shadow:inset 0 2px 4px rgba(110,90,50,.2)}
+.chip.active{color:#fff;border-color:rgba(0,0,0,.12);border-bottom:3px solid rgba(0,0,0,.28);text-shadow:0 1px 1px rgba(0,0,0,.25);
+  box-shadow:0 5px 14px rgba(60,78,37,.32),inset 0 1px 0 rgba(255,255,255,.45)}
+.chip[data-filter="all"].active{background:radial-gradient(120% 60% at 30% 0%,rgba(255,255,255,.38) 0 34%,transparent 35%),var(--leafW) 0 0/30px 30px,linear-gradient(135deg,#b9cf8f 0%,#86a35e 45%,#5f7a3f 100%);border-bottom-color:#4b6330}
+.chip .dot{box-shadow:0 0 0 2px rgba(255,255,255,.85),0 1px 3px rgba(0,0,0,.25)}
+
+/* การ์ดข่าว */
+.grid{gap:1.25rem;margin-top:.75rem}
+.card{background:linear-gradient(180deg,#fffefb 0%,#fbf6ea 100%);border:1px solid #e6dcc4;border-top-width:5px;border-bottom:4px solid #dccfb0;border-radius:20px;
+  box-shadow:var(--sh-card);transition:transform .18s ease,box-shadow .18s ease,border-color .18s}
+.card:hover{transform:translateY(-5px);border-color:#c9dba8;box-shadow:0 1px 0 #fff inset,0 16px 30px rgba(110,90,50,.20),0 0 0 3px rgba(169,191,134,.45)}
+.card:active{transform:translateY(1px) scale(.99);border-bottom-width:2px;box-shadow:0 3px 8px rgba(110,90,50,.18),inset 0 2px 4px rgba(110,90,50,.12)}
+.card .thumb-wrap{background:var(--leafG) 0 0/34px 34px,linear-gradient(135deg,#e2ebcd,#f6efdd);margin:8px 8px 0;width:auto;border-radius:14px;
+  box-shadow:inset 0 0 0 1px rgba(255,255,255,.7),inset 0 -6px 12px rgba(110,90,50,.10),0 3px 8px rgba(110,90,50,.12)}
+.source-badge{background:linear-gradient(180deg,#fffdf6,#e9efd6);color:#5f7a3f;border-bottom:3px solid #c8b58a;box-shadow:0 4px 10px rgba(95,122,63,.22),inset 0 1px 0 #fff}
+.thumb-fallback .src-name{color:#5f7a3f}
+.region-flag{background:linear-gradient(180deg,rgba(75,99,48,.85),rgba(55,73,34,.88));border:1px solid rgba(255,255,255,.35);box-shadow:0 3px 8px rgba(0,0,0,.25)}
+.tag{background-image:linear-gradient(180deg,rgba(255,255,255,.32),rgba(255,255,255,0) 55%,rgba(0,0,0,.08));border-bottom:2px solid rgba(0,0,0,.22);
+  text-shadow:0 1px 1px rgba(0,0,0,.25);box-shadow:0 3px 7px rgba(0,0,0,.16),inset 0 1px 0 rgba(255,255,255,.4)}
+.card-title{color:#33402a}
+.card-meta{border-top:1px dashed #e2d5b8}
+.card-meta .src{color:#5f7a3f}
+
+/* หน้าต่างติดตั้งบน iPhone */
+.ios-overlay{background:rgba(51,64,42,.5)}
+.ios-sheet{background:linear-gradient(180deg,#fffefb,#fbf6ea);border:1px solid #e6dcc4;border-bottom:5px solid #d9cba8;box-shadow:0 20px 40px rgba(40,55,25,.3)}
+.ios-step .n{background:linear-gradient(180deg,#b9cf8f,#7f9a5b);color:#fff;border-bottom:2px solid #4b6330;box-shadow:0 3px 6px rgba(95,122,63,.35)}
+.ios-close{background:radial-gradient(120% 60% at 30% 0%,rgba(255,255,255,.35) 0 34%,transparent 35%),var(--leafW) 0 0/30px 30px,linear-gradient(135deg,#aec788 0%,#7f9a5b 50%,#5c7740 100%);
+  color:#fff;border:1px solid #5f7a3f;border-bottom:4px solid #4b6330;text-shadow:0 1px 1px rgba(0,0,0,.2);box-shadow:0 6px 14px rgba(95,122,63,.32),inset 0 1px 0 rgba(255,255,255,.4);transition:transform .14s,box-shadow .14s}
+.ios-close:hover{transform:translateY(-2px);box-shadow:0 10px 18px rgba(95,122,63,.38),0 0 0 3px rgba(169,191,134,.35)}
+.ios-close:active{transform:translateY(2px);border-bottom-width:1px;box-shadow:inset 0 2px 5px rgba(0,0,0,.2)}
+
+/* ท้ายเว็บ */
+footer .app-info{display:inline-block;margin-top:12px;padding:8px 16px;border-radius:16px;color:#5d6650;background:linear-gradient(180deg,#fffefb,#f3ead7);
+  border:1px solid #e6dcc4;border-bottom:3px solid #d9cba8;box-shadow:0 4px 10px rgba(110,90,50,.12),inset 0 1px 0 #fff}
+footer .app-info strong{color:#5f7a3f}
+@media (max-width:520px){.stat{min-width:92px;padding:8px 10px 6px}.stats{gap:.6rem}header{border-radius:0 0 22px 22px}}
+@media (prefers-reduced-motion:reduce){.card,.chip,.stat,.install-btn,.ios-close{transition:none}.chip::after,.install-btn::after,.ios-close::after{display:none}}
+</style>
 </head>
 <body>
 
@@ -518,6 +609,8 @@
     <span>จัดทำโดย <strong>ภก.จีรภัทร พลายงาม</strong></span>
     <span class="sep">·</span>
     <span>กลุ่มงานการแพทย์แผนไทยและการแพทย์ทางเลือก สสจ.สมุทรปราการ</span>
+    <span class="sep">·</span>
+    <span class="ver-badge" title="เวอร์ชันและวันเวลาอัปเดตหน้าเว็บ">🍵 v2.0 มัทฉะนมอุ่น · อัปเดต 21 ธ.ค. 2569 15:30 น.</span>
   </div>
 </div>
 
@@ -591,6 +684,7 @@
 
 <footer>
   <div>แสดงเฉพาะหัวข้อข่าวและลิงก์กลับไปต้นทาง เพื่อเคารพลิขสิทธิ์ของสำนักข่าวเจ้าของเนื้อหา</div>
+  <div class="app-info">จัดทำโดย <strong>ภก.จีรภัทร พลายงาม สสจ.สมุทรปราการ</strong> · เวอร์ชัน 2.0 (ธีมมัทฉะนมอุ่น) · อัปเดตหน้าเว็บ 21 ธ.ค. 2569 15:30 น.</div>
 </footer>
 
 <script>
@@ -706,7 +800,7 @@ function buildFilterChips(items, categoryCounts) {
         c.style.color = '';
       });
       btn.classList.add('active');
-      btn.style.background = dotColor;
+      btn.style.background = `radial-gradient(120% 60% at 30% 0%, rgba(255,255,255,.38) 0 34%, transparent 35%), linear-gradient(135deg, ${dotColor}bb 0%, ${dotColor} 55%, ${dotColor} 100%)`;
       btn.style.color = '#fff';
       track('select_category', { news_category: cat });
       render();
