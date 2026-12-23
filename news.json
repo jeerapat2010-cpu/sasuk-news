@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-22T18:57:51.152990Z",
+  "updated_at": "2026-12-23T00:14:48.149002Z",
   "total_items": 150,
-  "source_count": 84,
+  "source_count": 83,
   "sources": [
     "ANTARA News",
     "American Spa",
@@ -21,6 +21,7 @@
     "Fortune Business Insights",
     "Frontiers",
     "HELLO! Magazine Thailand",
+    "Hanf Magazin",
     "Hfocus",
     "Hfocus.org",
     "Hospitality Net",
@@ -37,6 +38,7 @@
     "Oncodaily",
     "Pace University",
     "PhocusWire",
+    "Policy Circle",
     "Policy Watch",
     "RYT9",
     "Revista Merca2.0",
@@ -45,7 +47,6 @@
     "South China Morning Post",
     "Thai PBS",
     "ThaiPublica",
-    "Thaigov",
     "The Atlanta Journal-Constitution",
     "The Coverage",
     "The Manila Times",
@@ -58,7 +59,6 @@
     "UIC today",
     "UroToday",
     "Vietnam+ (VietnamPlus)",
-    "Vietnam.vn",
     "Workpoint TV",
     "bangkokbiznews",
     "banmuang.co.th",
@@ -72,7 +72,6 @@
     "thansettakij",
     "topnews.co.th",
     "БТА",
-    "مكتب أبوظبي الإعلامي",
     "กรมส่งเสริมการค้าระหว่างประเทศ (DITP)",
     "กระทรวงแรงงาน",
     "การตลาดวันละตอน",
@@ -89,16 +88,16 @@
     "国际在线"
   ],
   "category_counts": {
-    "กัญชา / กัญชง": 13,
+    "กัญชา / กัญชง": 12,
     "สมุนไพร": 17,
-    "ข่าวสุขภาพทั่วไป": 17,
-    "แพทย์แผนจีน": 23,
-    "เวลเนส": 20,
+    "ข่าวสุขภาพทั่วไป": 19,
+    "แพทย์แผนจีน": 22,
+    "เวลเนส": 21,
     "สปา": 11,
-    "แพทย์แผนไทย": 18,
-    "ฝังเข็ม": 14,
+    "แพทย์แผนไทย": 17,
+    "ฝังเข็ม": 15,
     "นวดไทย": 15,
-    "เทคโนโลยีการแพทย์": 2
+    "เทคโนโลยีการแพทย์": 1
   },
   "items": [
     {
@@ -148,6 +147,30 @@
       "summary": "คกก.สมุนไพรฯ เคาะหลักการแผนฯ 3 ดันเศรษฐกิจ 8 หมื่นล้าน ขยายฐานสู่ Thai-Beauty-อาหารเสริม-สัตว์เลี้ยง-เวลเนส พร้อมเดินหน้าเจ้าภาพประชุม WHO…",
       "date": "2026-12-22",
       "id": "10e08ff9e940c80d379f8caf570826de"
+    },
+    {
+      "title": "ไม่มีดอกกัญชาตามใบสั่งยาประกันสุขภาพอีกต่อไป: ต้องทำอย่างไร? - Hanf Magazin",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcW5JRWtudXJ1U0lyZjhRS19taDAzNEJOWFE3TndhbEo2WkdsSG9zeWhYb293TlhiLXBTckUzVE52YUNmSDk2cVRFU09MRmpsM2o1bmZQOVBZSXYxUzM1bXNzWGM2ajA2Q3ktMFRKc1lBSDdVY0FQODNlM0R6YjZMWGhwZWoybHpmMnhLeWdqWE5ZbzN2RVNCOA?oc=5",
+      "source": "Hanf Magazin",
+      "category": "กัญชา / กัญชง",
+      "region": "ในประเทศ",
+      "topic_page": null,
+      "image": null,
+      "summary": "ไม่มีดอกกัญชาตามใบสั่งยาประกันสุขภาพอีกต่อไป: ต้องทำอย่างไร?&nbsp;&nbsp;Hanf Magazin",
+      "date": "2026-12-22",
+      "id": "e630ed32f9cecad8df2ce27a506fd664"
+    },
+    {
+      "title": "188,453 เหลือ 9,757 คดี: รายงานทางเลือกสรุป CanG แบบผสม - Hanf Magazin",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNc1FwZGZCWlVWaElpaFZ4TkhyZWJzWGlMVDhYVHdNY1pETjF1eDRkU2VNR09obDBpam9zc0NqUVpkN0F4aWNnWE93Mk9iLVJwYzFGMjFZUGRzalhwaU1qYzZmdXh2cE5IZlBONk5YQTFqdWc0MGM1RE4yNGhYV3JBNFVFMXFVVmgzdmpwTHR5Tk1zb2V6SUJCdkVqZWxhZVhuU0o5TGJyaWtETFUtXzZhNHlpLXJTNnFueC1F?oc=5",
+      "source": "Hanf Magazin",
+      "category": "ข่าวสุขภาพทั่วไป",
+      "region": "ในประเทศ",
+      "topic_page": null,
+      "image": null,
+      "summary": "188,453 เหลือ 9,757 คดี: รายงานทางเลือกสรุป CanG แบบผสม&nbsp;&nbsp;Hanf Magazin",
+      "date": "2026-12-22",
+      "id": "b96efb66b4e3cb9874a295d6b2970a2b"
     },
     {
       "title": "divana ชวนคืนสมดุลให้กายและใจส่งท้ายปี - banmuang.co.th",
@@ -354,18 +377,6 @@
       "id": "2ec4de865218d9f88b53c2a17001f712"
     },
     {
-      "title": "คณะผู้แทนจากมหาวิทยาลัยการแพทย์และเภสัชศาสตร์ไฮฟอง เข้าร่วมงานฉลองครบรอบ 70 ปีของมหาวิทยาลัยการแพทย์แผนจีนกวางซี - Vietnam.vn",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQU3FvX1pUelpKajlFY01MVUVqbG00WWtlTGRjQ3BuQ1NuVUtfdWlxZ3BxYkVvSHVfUU5KZ3BJVC1jMTRLWktQZ1RqM2ZMdzJ0Qk5NN2t3b20zMnlXLUJEa0ZIdUg4OHJ4aGcteldmWWRWR0JWanUwSWJobENWUWV3S1FzX1BLWFMtYk9vTUdFb0gwUmpKVTlEd2tsM3YzSDFvMzZ3dUZKMWtFSTEwcXZiQlVHMS1ReVo4YVFEWGNhT3VRMWRfSU91SEN0OHZwX3dGRWtCcV9jLTBmQTJrcEE?oc=5",
-      "source": "Vietnam.vn",
-      "category": "แพทย์แผนจีน",
-      "region": "ในประเทศ",
-      "topic_page": null,
-      "image": null,
-      "summary": "คณะผู้แทนจากมหาวิทยาลัยการแพทย์และเภสัชศาสตร์ไฮฟอง เข้าร่วมงานฉลองครบรอบ 70 ปีของมหาวิทยาลัยการแพทย์แผนจีนกวางซี&nbsp;&nbsp;Vietnam.vn",
-      "date": "2026-12-16",
-      "id": "4f8094ceda35fc4036231d4b31d2d8cb"
-    },
-    {
       "title": "คนไทยแห่เข้าก๊วนรักสุขภาพ 81% ร่วม Wellness Community เปิดช่องแบรนด์ปั้นยอดขาย - posttoday",
       "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBDUWhPeGMzbjQ5bHltcEFSNjgwUkVkVU05LXdpVldxdnBwd3FrV01FYURpdDF4Q2J0Z2FMdGZuVl9kc0t2bHhLM3AzRlZRS0w4N0hnYw?oc=5",
       "source": "posttoday",
@@ -376,18 +387,6 @@
       "summary": "คนไทยแห่เข้าก๊วนรักสุขภาพ 81% ร่วม Wellness Community เปิดช่องแบรนด์ปั้นยอดขาย&nbsp;&nbsp;posttoday",
       "date": "2026-12-16",
       "id": "f70932208be5ccdfcabb21a87097e113"
-    },
-    {
-      "title": "วิทยาลัยการแพทย์แผนตะวันออก ม.รังสิต เปิดรับสมัครบุคคลทั่วไป เรียนประกาศนียบัตรการแพทย์แผนไทย เสาร์-อาทิตย์ รุ่นที่ 9 - ผู้จัดการออนไลน์",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB1SURoREtWOVdVWndFX25LbEx3eTFXQ3VFTG9zVjBGWEtTdGlPdUJYS2NYbjFEeWZCZFlwaGhKUXB0ekxSY2R5MUYyZ1MwN2NPbWFHNDZiOHFfQQ?oc=5",
-      "source": "ผู้จัดการออนไลน์",
-      "category": "แพทย์แผนไทย",
-      "region": "ในประเทศ",
-      "topic_page": null,
-      "image": null,
-      "summary": "วิทยาลัยการแพทย์แผนตะวันออก ม.รังสิต เปิดรับสมัครบุคคลทั่วไป เรียนประกาศนียบัตรการแพทย์แผนไทย เสาร์-อาทิตย์ รุ่นที่…",
-      "date": "2026-12-15",
-      "id": "2c856a4259f9684fee98f73101d612e9"
     },
     {
       "title": "กลุ่มงานการแพทย์แผนไทยและการแพทย์ทางเลือก ร่วมงาน “มหกรรมนวดไทย จังหวัดนครราชสีมา” สืบสานภูมิปัญญาไทย ยกระดับมาตรฐานวิชาชีพ - สำนัก สารนิเทศ",
@@ -618,18 +617,6 @@
       "id": "274e12e3ce6904745476483f3f0e04ee"
     },
     {
-      "title": "กรมแพทย์แผนไทยฯ เผยร่าง พ.ร.บ.กัญชา ผ่านชั้นกฤษฎีกาแล้ว จ่อชง สลน. เดินหน้าคุมเข้มทุกมิติ - มติชนออนไลน์",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1FSlNickNsTFItS1NscUFLMXBDS0psamt0ejdpN05SS2JsOWdmWDM5ckVrdFlzMnM3dkdZQlFfRkJ4d0o3a0FwdFp5VmdWMHZOVE9jdE1PV0pQcFFrYm9JR09HVzNaTWJmcUE?oc=5",
-      "source": "มติชนออนไลน์",
-      "category": "แพทย์แผนไทย",
-      "region": "ในประเทศ",
-      "topic_page": null,
-      "image": null,
-      "summary": "กรมแพทย์แผนไทยฯ เผยร่าง พ.ร.บ.กัญชา ผ่านชั้นกฤษฎีกาแล้ว จ่อชง สลน. เดินหน้าคุมเข้มทุกมิติ&nbsp;&nbsp;มติชนออนไลน์",
-      "date": "2026-11-29",
-      "id": "5ccae1fdc621686a592a4a572ebe7cf7"
-    },
-    {
       "title": "\"หมอสมิทธิ์\" แนะร่าง กม.กัญชา นิยาม \"เพื่อการแพทย์\" ให้ชัด ห่วงปัญหาสูบช่อดอกกัญชา - Hfocus.org",
       "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1kNWh5Uy0yTHEtLU1uWlBhY0EwSmVnZTdCVkdMc1BaNHlQNE9QYnNNUWRNVmZ2RExsWjlvVmxxbnRBRDlpWlZaYWFnaWVPUjl5cTNhU2wxZw?oc=5",
       "source": "Hfocus.org",
@@ -666,18 +653,6 @@
       "id": "6c81ee5abcbffca6aa005f09663a9972"
     },
     {
-      "title": "เปิดเวทีสื่อสารนโยบาย DTAM Next กรมการแพทย์แผนไทยฯยกระดับบริการสุขภาพ - Hfocus.org",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBOQnlEZGN2a2pDOVZJOTFrR2taTGg1MTJhYnBzYjhkSncwYXRPX0xTZHk3R213WW9hdU1SV1J6MGpOMXlPWDJYNmxvRHVPaktzS3VqMFp0bw?oc=5",
-      "source": "Hfocus.org",
-      "category": "แพทย์แผนไทย",
-      "region": "ในประเทศ",
-      "topic_page": null,
-      "image": null,
-      "summary": "เปิดเวทีสื่อสารนโยบาย DTAM Next กรมการแพทย์แผนไทยฯยกระดับบริการสุขภาพ&nbsp;&nbsp;Hfocus.org",
-      "date": "2026-11-20",
-      "id": "3776fb45e9549e87a15596f087c4b880"
-    },
-    {
       "title": "กรมการแพทย์แผนไทยฯ สั่งเพิกถอนใบอนุญาต 'ร้านกัญชา' 24 ราย - bangkokbiznews",
       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0xdlgyX0dOekFYOW5vakJHck5uZ2xKV2M3UkxDU0VjYU9GelJVd0hELWNSTklud3YxaWF2WUU4WXlTQkdkQjc4VXIwd0dUVE5VVHFXY2xmN1VRTklsVm5LSXZQTlNFTW1OOUhV?oc=5",
       "source": "bangkokbiznews",
@@ -688,6 +663,18 @@
       "summary": "กรมการแพทย์แผนไทยฯ สั่งเพิกถอนใบอนุญาต 'ร้านกัญชา' 24 ราย&nbsp;&nbsp;bangkokbiznews",
       "date": "2026-11-20",
       "id": "1d9f11603e1532c69fafa1f9c5faee37"
+    },
+    {
+      "title": "เปิดเวทีสื่อสารนโยบาย DTAM Next กรมการแพทย์แผนไทยฯยกระดับบริการสุขภาพ - Hfocus.org",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBOQnlEZGN2a2pDOVZJOTFrR2taTGg1MTJhYnBzYjhkSncwYXRPX0xTZHk3R213WW9hdU1SV1J6MGpOMXlPWDJYNmxvRHVPaktzS3VqMFp0bw?oc=5",
+      "source": "Hfocus.org",
+      "category": "แพทย์แผนไทย",
+      "region": "ในประเทศ",
+      "topic_page": null,
+      "image": null,
+      "summary": "เปิดเวทีสื่อสารนโยบาย DTAM Next กรมการแพทย์แผนไทยฯยกระดับบริการสุขภาพ&nbsp;&nbsp;Hfocus.org",
+      "date": "2026-11-20",
+      "id": "3776fb45e9549e87a15596f087c4b880"
     },
     {
       "title": "ส่วนนี้ของ \"หมู\" แพทย์แผนจีนยกเทียบ \"ยาบำรุง 10 ขนาน\" ดีจริงหรือแค่ความเชื่อ? - Sanook",
@@ -736,6 +723,18 @@
       "summary": "เครือร้านยา Boots ในอังกฤษ เริ่มให้บริการสั่งจ่ายกัญชาทางการแพทย์&nbsp;&nbsp;RYT9",
       "date": "2026-11-17",
       "id": "b5c82ce0faaae0eacb04870970690c18"
+    },
+    {
+      "title": "ปิดฉาก GWS 2026 ดันยุทธศาสตร์เชื่อมโยง \"แพทย์แผนไทย\" มุ่งเป็น Medical & Wellness Hub - Hfocus.org",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1CM3Z6enFLZmlUbHhyYXg2eTZhMzRjU3FTMkR1NGpfNG5JaS15VjdjeGtBX2R2TjBrd0ZVWmRmSU9TYVY2R2ZHbHdiNXJGbU5CVU5sTlJPdw?oc=5",
+      "source": "Hfocus.org",
+      "category": "แพทย์แผนไทย",
+      "region": "ในประเทศ",
+      "topic_page": null,
+      "image": null,
+      "summary": "ปิดฉาก GWS 2026 ดันยุทธศาสตร์เชื่อมโยง \"แพทย์แผนไทย\" มุ่งเป็น Medical & Wellness Hub&nbsp;&nbsp;Hfocus.org",
+      "date": "2026-11-16",
+      "id": "13e87bb16fe6df1d7a59b921c3fea833"
     },
     {
       "title": "UIC research: Treating cancer pain with acupuncture - UIC today",
@@ -978,6 +977,18 @@
       "id": "3d10483c80826656a2454845d034d069"
     },
     {
+      "title": "ประกาศผลการแข่งขัน DTAM Digital Hackathon 2026 ผสาน‘AI - ภูมิปัญญาไทย’ - Hfocus.org",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5TWndVMWg1TTgtamliaHh0bHdpdFM1UE56bnllT3lpRm5KbW9YcThwN1R1MDY3Q2gwQkVyeVhpSGFmRndnQnRhSndzZzZ3Q3J0MEx3bVVYVQ?oc=5",
+      "source": "Hfocus.org",
+      "category": "ข่าวสุขภาพทั่วไป",
+      "region": "ในประเทศ",
+      "topic_page": null,
+      "image": null,
+      "summary": "ประกาศผลการแข่งขัน DTAM Digital Hackathon 2026 ผสาน‘AI - ภูมิปัญญาไทย’&nbsp;&nbsp;Hfocus.org",
+      "date": "2026-10-31",
+      "id": "aa864cdeae2a179d0380643d7268adb7"
+    },
+    {
       "title": "“สกลธี” ยื่น ร่าง พ.ร.บ. ควบคุม “กัญชา” คุมเข้มเน้นทางการแพทย์-เพิ่มโทษหนัก - Hfocus.org",
       "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1yYTVJaU8tYTdjQUhLQUtpX0lNOE00SGYyb2UzVTQxVEdTcUx3YWk4Q190SW4zMTd3Q2lVcEdrV21ER1BvVzlOUDVzN3A0ay1XcUFqdU9BSQ?oc=5",
       "source": "Hfocus.org",
@@ -1024,6 +1035,18 @@
       "summary": "Why wellness is your hotel’s most important new booking driver&nbsp;&nbsp;Hospitality Net",
       "date": "2026-10-22",
       "id": "cc198d9d18be946e8079069fe81ffa40"
+    },
+    {
+      "title": "สภาการแพทย์แผนไทย เร่งตรวจสอบปมโซเชียลฯ แพร่ภาพการฝังเข็ม - สสจ.พะเยาตรวจสอบเช่นกัน - Hfocus.org",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE56RldLN3l4M0s4LTFEQ05Gb3hxeFpFYUNKM2QwNjdtZTVFeU93ZUtJUExIN3pGUk5nMTZaazg4MEkxRzNXZV9KU2k4YnFlYXZoNmVhMlBsZw?oc=5",
+      "source": "Hfocus.org",
+      "category": "ฝังเข็ม",
+      "region": "ในประเทศ",
+      "topic_page": null,
+      "image": null,
+      "summary": "สภาการแพทย์แผนไทย เร่งตรวจสอบปมโซเชียลฯ แพร่ภาพการฝังเข็ม - สสจ.พะเยาตรวจสอบเช่นกัน&nbsp;&nbsp;Hfocus.org",
+      "date": "2026-10-16",
+      "id": "3b46411c033d0cda3dc5e6be7ccf1f36"
     },
     {
       "title": "สธ. เพิ่ม ‘แพทย์แผนจีน-เวชสถิติ’ ให้ ‘นับอายุงานต่อเนื่อง’ เพื่อรับ ‘เบี้ยเลี้ยงเหมาจ่าย’ ได้ - The Coverage",
@@ -1110,18 +1133,6 @@
       "id": "815393f543fc0abb44b1b931626c5e5e"
     },
     {
-      "title": "เครือข่ายแพทย์ฯ ต้านภัยยาเสพติด ชวนลงชื่อหนุนร่าง พ.ร.บ.กัญชา กัญชง ฉบับ “ทวี สอดส่อง” - Hfocus.org",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBVUmhpcWh3UGEzdy1acEtreWlFQ2t0Y1NEVkx3ajdGM0g0QmJCU2hTTVZiYkgtT0pyNzJnNFdtekFjN1pqVzNxNnRIOV83Z1BqRFkyLTlWOA?oc=5",
-      "source": "Hfocus.org",
-      "category": "กัญชา / กัญชง",
-      "region": "ในประเทศ",
-      "topic_page": null,
-      "image": null,
-      "summary": "เครือข่ายแพทย์ฯ ต้านภัยยาเสพติด ชวนลงชื่อหนุนร่าง พ.ร.บ.กัญชา กัญชง ฉบับ “ทวี สอดส่อง”&nbsp;&nbsp;Hfocus.org",
-      "date": "2026-10-08",
-      "id": "6b53c74678b6e1d9f737c0a65daf05dc"
-    },
-    {
       "title": "ดร.นพ.ไพโรจน์ ชี้กฎหมายกัญชาไทย ถึงเวลาสร้างระบบกำกับ-บังคับใช้ได้จริง - Hfocus.org",
       "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9Hb3dVSEh5MUpFZ3RYNDREbldSX001RFZ3Nm5JNW9QMWFvWlA1UTQzRUNjZmN1RTBxZEVhYm1YTWpDTDc3SDVhOFBxXzkxcFl3WE1FbmxZMA?oc=5",
       "source": "Hfocus.org",
@@ -1134,6 +1145,18 @@
       "id": "78e51bbf33b316e09116712355dbec48"
     },
     {
+      "title": "เครือข่ายแพทย์ฯ ต้านภัยยาเสพติด ชวนลงชื่อหนุนร่าง พ.ร.บ.กัญชา กัญชง ฉบับ “ทวี สอดส่อง” - Hfocus.org",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBVUmhpcWh3UGEzdy1acEtreWlFQ2t0Y1NEVkx3ajdGM0g0QmJCU2hTTVZiYkgtT0pyNzJnNFdtekFjN1pqVzNxNnRIOV83Z1BqRFkyLTlWOA?oc=5",
+      "source": "Hfocus.org",
+      "category": "กัญชา / กัญชง",
+      "region": "ในประเทศ",
+      "topic_page": null,
+      "image": null,
+      "summary": "เครือข่ายแพทย์ฯ ต้านภัยยาเสพติด ชวนลงชื่อหนุนร่าง พ.ร.บ.กัญชา กัญชง ฉบับ “ทวี สอดส่อง”&nbsp;&nbsp;Hfocus.org",
+      "date": "2026-10-08",
+      "id": "6b53c74678b6e1d9f737c0a65daf05dc"
+    },
+    {
       "title": "Meet the Winners of the 2026 World Spa Awards - American Spa",
       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQ3hUaTJ5djJFeThHX2kxY2VoYVFKTklza3Z0Znl2VDAyREktNXBRcjFSZFBOLXBIeVR3VmdTRXdHclgzeUFMdHFielE0UWN6U01VSVBrVGFjMUlFQ3Y4ckEzT3lCTER3V0Z4amlpZkFRTkREenhaWDJxbVlMSjkwSDdpaGg?oc=5",
       "source": "American Spa",
@@ -1144,18 +1167,6 @@
       "summary": "Meet the Winners of the 2026 World Spa Awards&nbsp;&nbsp;American Spa",
       "date": "2026-10-08",
       "id": "10cc4adb042cc6e2d75792001e1d310e"
-    },
-    {
-      "title": "2nd Al Shifaa Summit for Integrative Medicine to take place in Abu Dhabi - مكتب أبوظبي الإعلامي",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNem1FUkV4MW1STGFnbXVXWEN2UDhUVFplUWROZ3VhMXpIT3l0bHpZZy04MGYxcWZ2S1NyMzE2N3ZEcHdyeVItWmcyUF9NWmRXMHhMQ1RVamhaTWp6Si0wbU1EOXFZU1hXaUtNSlN6Y1A2WWltZ1dEcXNQUGo5UDQ1c1pNXzJYTE04UFdpQmJ4S19HU0M1ZTdYdlFublM5Q0lRdmtTSzhpaVJqY2dIclZmMi1Xcmd3OVE?oc=5",
-      "source": "مكتب أبوظبي الإعلامي",
-      "category": "เทคโนโลยีการแพทย์",
-      "region": "ต่างประเทศ",
-      "topic_page": null,
-      "image": null,
-      "summary": "2nd Al Shifaa Summit for Integrative Medicine to take place in Abu Dhabi&nbsp;&nbsp;مكتب أبوظبي الإعلامي",
-      "date": "2026-10-05",
-      "id": "2fe36b5ef41cc6f3aa3564b7c0d196e6"
     },
     {
       "title": "IIIM Celebrates 85th CSIR Foundation Day, Focus On Integrative Medicine And Research-Industry Linkages - Daily Excelsior",
@@ -1506,18 +1517,6 @@
       "id": "0b1805b4d645e8b79f1e913a96450858"
     },
     {
-      "title": "สธ. ปั้นผู้ประกอบการกัญชาทางการแพทย์รุ่นแรก ยกระดับมาตรฐานธุรกิจสู่สากล - thansettakij",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5GemV6elppYnJFb2pSRTdKSThUUmo2M0dYeldPVlkwdHd1OU9WY09KUnQ5M2FTTkk1bDRDZk8telpoTGU3bHBCdjQ5ZzJ4ZEdWMEYzVk9uU0NJc0dCdFNmajdPdlpfS2FQbHc?oc=5",
-      "source": "thansettakij",
-      "category": "กัญชา / กัญชง",
-      "region": "ในประเทศ",
-      "topic_page": null,
-      "image": null,
-      "summary": "สธ. ปั้นผู้ประกอบการกัญชาทางการแพทย์รุ่นแรก ยกระดับมาตรฐานธุรกิจสู่สากล&nbsp;&nbsp;thansettakij",
-      "date": "2026-08-10",
-      "id": "957fdf62e2c4f74d25d04f6023af4cb6"
-    },
-    {
       "title": "ข้าราชการเจอออฟฟิศซินโดรม เบิกค่านวดแผนไทยจนงบฯ พุ่ง กรมบัญชีกลางจ่อคุมเข้มการเบิกให้รัดกุม - SondhiX",
       "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5xY1JrTzB2T3RBUUp0ZmFIbi1KSGxaYlpBYTFDaFlaTVUtX3ZjdnlBVGZGWnh4U3lqTnRqWmNZM2VRa3VUMmwyTmhxbzlsX3I2cFNDOWpR?oc=5",
       "source": "SondhiX",
@@ -1662,18 +1661,6 @@
       "id": "a13340a6df1fa6977b5ef62ce8a1a32d"
     },
     {
-      "title": "รัฐบาลยืนยัน \"กัญชาไม่เสรี\" ย้ำประกาศ สธ. คุมเข้มช่อดอก ซื้อ-ขายต้องมีใบสั่งแพทย์เท่านั้น เตือนลักลอบนำออกนอกประเทศโทษหนัก! จำคุกสูงสุด 10 ปี ปรับ 4 เท่า หรือทั้งจำทั้งปรับ - Thaigov",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBmOGM1UXNITWlNUTUwR0RNeEU0bE9qcElpMTQxeGNpS0NZd1JWenFZZnFFQ1gtbXl0NFZ0TTFPZ2JYZkhXbWRLYy1OVnBYUQ?oc=5",
-      "source": "Thaigov",
-      "category": "กัญชา / กัญชง",
-      "region": "ในประเทศ",
-      "topic_page": null,
-      "image": null,
-      "summary": "รัฐบาลยืนยัน \"กัญชาไม่เสรี\" ย้ำประกาศ สธ. คุมเข้มช่อดอก ซื้อ-ขายต้องมีใบสั่งแพทย์เท่านั้น เตือนลักลอบนำออกนอกประเทศโทษหนัก! จำคุกสูงสุด 10…",
-      "date": "2026-07-16",
-      "id": "92081c21bcb126fa3212f0efa4e236e6"
-    },
-    {
       "title": "เปิดไทม์ไลน์กฎหมายคุมเข้ม “กัญชาทางการแพทย์” ก่อนกรมแพทย์แผนไทยฯ ชงร่างฯ พ.ร.บ. ควบคุมกัญชา พ.ศ. .... เสนอรัฐบาล 24 ก.ค. นี้ - สำนัก สารนิเทศ",
       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9OdVg3Mi1HYm9lV1BBcl9XVFZMZjZPZkdFaEUtWlJ0RUV6MWNyTUpoeHhvTVAzZEpWdHdzOGM1UzJ1LWphZWRvOF90dUdhZnZzdGNfZGVRMGJrQQ?oc=5",
       "source": "สำนัก สารนิเทศ",
@@ -1816,6 +1803,18 @@
       "summary": "ILSC Medical Systems Directorate showcases future of military medical technology at Fort Detrick summit&nbsp;&nbsp;Army.mil",
       "date": "2026-06-04",
       "id": "57c7deaee4dfe3758f1d8cd42076cd0c"
+    },
+    {
+      "title": "Wellness industry can power jobs, exports, tourism | Policy Circle - Policy Circle",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE53ck1mLWp4QjVQanlSSXFiVlY4WjF6WkVEdEkwUXlpeWNVV0NqNTVhejIwSnlqZWd0NS1oVmJTZXNhZV9GUVFrRnVhTmVMRlJvREx5UFE3bW9vTnZTOEVpVmZjelp3U0xPTkM5dU9n0gFzQVVfeXFMTV9SOUR0LXJtcExUN2E2d2lOVUFMd202ckZSRlQyWUg3VlhucWxlaG01SXVDUzJUWjRfLTlsQzlCekptZXVXVE0xYVJDM2xNRGpGQkFHb21rNlU0enBOY1A4VGRCRy1QYXI4LUJBSU5hSWk2Yw?oc=5",
+      "source": "Policy Circle",
+      "category": "เวลเนส",
+      "region": "ต่างประเทศ",
+      "topic_page": null,
+      "image": null,
+      "summary": "Wellness industry can power jobs, exports, tourism | Policy Circle&nbsp;&nbsp;Policy Circle",
+      "date": "2026-05-31",
+      "id": "75f5a0f2280cdae3a3201e6ca326cb24"
     },
     {
       "title": "EASL 2026: ‘Natural’ Wellness Supplements Linked to Liver Injury - EMJ",
